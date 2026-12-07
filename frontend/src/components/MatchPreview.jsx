@@ -13,12 +13,12 @@ function pct(v, decimals = 0) {
 
 function FormBadge({ result }) {
   const map = {
-    W: 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30',
-    D: 'bg-gray-700/60 text-gray-300 border border-gray-600/30',
-    L: 'bg-red-500/20 text-red-400 border border-red-500/30',
+    W: 'bg-[var(--chart-2)]/15 text-[var(--chart-2)] border border-[var(--chart-2)]/30',
+    D: 'bg-[var(--muted)] text-[var(--muted-foreground)] border border-[var(--border)]',
+    L: 'bg-[var(--chart-5)]/15 text-[var(--chart-5)] border border-[var(--chart-5)]/30',
   }
   return (
-    <span className={`inline-flex items-center justify-center w-6 h-6 rounded text-[11px] font-bold ${map[result] ?? 'bg-gray-700 text-gray-400'}`}>
+    <span className={`inline-flex items-center justify-center w-6 h-6 rounded text-[11px] font-bold ${map[result] ?? 'bg-[var(--muted)] text-[var(--muted-foreground)]'}`}>
       {result}
     </span>
   )
@@ -26,9 +26,9 @@ function FormBadge({ result }) {
 
 function StatBox({ label, value }) {
   return (
-    <div className="flex flex-col items-center bg-gray-800/50 rounded-lg px-3 py-2 min-w-0">
-      <span className="text-[10px] text-gray-500 uppercase tracking-wider whitespace-nowrap">{label}</span>
-      <span className="text-sm font-semibold text-white tabular-nums mt-0.5">{value ?? '—'}</span>
+    <div className="flex flex-col items-center bg-[var(--secondary)]/50 rounded-lg px-3 py-2 min-w-0">
+      <span className="text-[10px] text-[var(--muted-foreground)] uppercase tracking-wider whitespace-nowrap">{label}</span>
+      <span className="text-sm font-semibold text-[var(--foreground)] tabular-nums mt-0.5">{value ?? '—'}</span>
     </div>
   )
 }
@@ -36,14 +36,14 @@ function StatBox({ label, value }) {
 function SectionHeader({ icon, title }) {
   return (
     <div className="flex items-center gap-2 mb-3">
-      <span className="text-emerald-400">{icon}</span>
-      <h3 className="text-xs font-semibold uppercase tracking-wider text-gray-400">{title}</h3>
+      <span className="text-[var(--muted-foreground)]">{icon}</span>
+      <h3 className="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">{title}</h3>
     </div>
   )
 }
 
 function Divider() {
-  return <div className="border-t border-gray-800 my-5" />
+  return <div className="border-t border-[var(--border)] my-5" />
 }
 
 // ---------------------------------------------------------------------------
@@ -60,27 +60,27 @@ function WinProbSection({ d }) {
       <SectionHeader icon="⚽" title="Win Probabilities" />
 
       {/* Elo ratings */}
-      <div className="flex justify-between text-[11px] text-gray-500 mb-3">
-        <span>Elo <span className="text-gray-300 font-medium">{d.home_elo}</span></span>
-        <span>Elo <span className="text-gray-300 font-medium">{d.away_elo}</span></span>
+      <div className="flex justify-between text-[11px] text-[var(--muted-foreground)] mb-3">
+        <span>Elo <span className="text-[var(--foreground)] font-medium">{d.home_elo}</span></span>
+        <span>Elo <span className="text-[var(--foreground)] font-medium">{d.away_elo}</span></span>
       </div>
 
       {/* Probability bars */}
       <div className="flex h-8 rounded-lg overflow-hidden mb-2">
         <div
-          className="flex items-center justify-center text-xs font-bold text-white bg-emerald-600 transition-all"
+          className="flex items-center justify-center text-xs font-bold text-[var(--primary-foreground)] bg-[var(--primary)] transition-all"
           style={{ width: `${ph}%` }}
         >
           {ph >= 12 ? `${ph}%` : ''}
         </div>
         <div
-          className="flex items-center justify-center text-xs font-bold text-white bg-gray-600 transition-all"
+          className="flex items-center justify-center text-xs font-bold text-[var(--foreground)] bg-[var(--muted)] transition-all"
           style={{ width: `${pd}%` }}
         >
           {pd >= 10 ? `${pd}%` : ''}
         </div>
         <div
-          className="flex items-center justify-center text-xs font-bold text-white bg-red-600 transition-all"
+          className="flex items-center justify-center text-xs font-bold text-[var(--primary-foreground)] bg-[var(--muted-foreground)] transition-all"
           style={{ width: `${pa}%` }}
         >
           {pa >= 12 ? `${pa}%` : ''}
@@ -89,19 +89,19 @@ function WinProbSection({ d }) {
 
       <div className="flex justify-between text-[11px]">
         <div className="flex flex-col items-start gap-0.5">
-          <span className="w-2 h-2 rounded-full bg-emerald-500 inline-block mr-1" />
-          <span className="text-emerald-400 font-semibold">{ph}%</span>
-          <span className="text-gray-500">Home win</span>
+          <span className="w-2 h-2 rounded-full bg-[var(--primary)] inline-block mr-1" />
+          <span className="text-[var(--primary)] font-semibold">{ph}%</span>
+          <span className="text-[var(--muted-foreground)]">Home win</span>
         </div>
         <div className="flex flex-col items-center gap-0.5">
-          <span className="w-2 h-2 rounded-full bg-gray-500 inline-block mr-1" />
-          <span className="text-gray-300 font-semibold">{pd}%</span>
-          <span className="text-gray-500">Draw</span>
+          <span className="w-2 h-2 rounded-full bg-[var(--muted-foreground)]/50 inline-block mr-1" />
+          <span className="text-[var(--foreground)] font-semibold">{pd}%</span>
+          <span className="text-[var(--muted-foreground)]">Draw</span>
         </div>
         <div className="flex flex-col items-end gap-0.5">
-          <span className="w-2 h-2 rounded-full bg-red-500 inline-block mr-1" />
-          <span className="text-red-400 font-semibold">{pa}%</span>
-          <span className="text-gray-500">Away win</span>
+          <span className="w-2 h-2 rounded-full bg-[var(--muted-foreground)] inline-block mr-1" />
+          <span className="text-[var(--muted-foreground)] font-semibold">{pa}%</span>
+          <span className="text-[var(--muted-foreground)]">Away win</span>
         </div>
       </div>
     </div>
@@ -122,21 +122,21 @@ function GoalsSection({ goals }) {
       <div className="grid grid-cols-2 gap-4">
         {/* Over / Under table */}
         <div>
-          <p className="text-[10px] uppercase tracking-wider text-gray-500 mb-2">Over / Under</p>
+          <p className="text-[10px] uppercase tracking-wider text-[var(--muted-foreground)] mb-2">Over / Under</p>
           <table className="w-full text-xs">
             <thead>
-              <tr className="text-gray-500">
+              <tr className="text-[var(--muted-foreground)]">
                 <th className="text-left font-normal pb-1">Market</th>
                 <th className="text-right font-normal pb-1">Over</th>
                 <th className="text-right font-normal pb-1">Under</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-gray-800">
+            <tbody className="divide-y divide-[var(--border)]">
               {['0.5', '1.5', '2.5', '3.5'].map(t => (
                 <tr key={t}>
-                  <td className="py-1 text-gray-400">{t} goals</td>
-                  <td className="py-1 text-right text-emerald-400 font-medium tabular-nums">{pct(ou[t]?.over)}</td>
-                  <td className="py-1 text-right text-red-400 font-medium tabular-nums">{pct(ou[t]?.under)}</td>
+                  <td className="py-1 text-[var(--muted-foreground)]">{t} goals</td>
+                  <td className="py-1 text-right text-[var(--primary)] font-medium tabular-nums">{pct(ou[t]?.over)}</td>
+                  <td className="py-1 text-right text-[var(--muted-foreground)] font-medium tabular-nums">{pct(ou[t]?.under)}</td>
                 </tr>
               ))}
             </tbody>
@@ -145,27 +145,27 @@ function GoalsSection({ goals }) {
 
         {/* BTTS + to score */}
         <div className="flex flex-col gap-2">
-          <p className="text-[10px] uppercase tracking-wider text-gray-500 mb-1">Both Teams Score</p>
+          <p className="text-[10px] uppercase tracking-wider text-[var(--muted-foreground)] mb-1">Both Teams Score</p>
           <div className="flex gap-2">
-            <div className="flex-1 bg-emerald-500/10 border border-emerald-500/20 rounded-lg p-2 text-center">
-              <div className="text-lg font-bold text-emerald-400 tabular-nums">{pct(goals.btts)}</div>
-              <div className="text-[10px] text-gray-500">Yes</div>
+            <div className="flex-1 bg-[var(--primary)]/10 border border-[var(--primary)]/25 rounded-lg p-2 text-center">
+              <div className="text-lg font-bold text-[var(--primary)] tabular-nums">{pct(goals.btts)}</div>
+              <div className="text-[10px] text-[var(--muted-foreground)]">Yes</div>
             </div>
-            <div className="flex-1 bg-gray-800/50 rounded-lg p-2 text-center">
-              <div className="text-lg font-bold text-gray-300 tabular-nums">{pct(1 - (goals.btts ?? 0))}</div>
-              <div className="text-[10px] text-gray-500">No</div>
+            <div className="flex-1 bg-[var(--secondary)]/50 rounded-lg p-2 text-center">
+              <div className="text-lg font-bold text-[var(--foreground)] tabular-nums">{pct(1 - (goals.btts ?? 0))}</div>
+              <div className="text-[10px] text-[var(--muted-foreground)]">No</div>
             </div>
           </div>
 
-          <p className="text-[10px] uppercase tracking-wider text-gray-500 mt-1">Team to Score</p>
+          <p className="text-[10px] uppercase tracking-wider text-[var(--muted-foreground)] mt-1">Team to Score</p>
           <div className="flex flex-col gap-1.5 text-xs">
-            <div className="flex justify-between items-center bg-gray-800/40 rounded px-2 py-1.5">
-              <span className="text-gray-400">Home</span>
-              <span className="font-semibold text-white tabular-nums">{pct(goals.home_to_score)}</span>
+            <div className="flex justify-between items-center bg-[var(--secondary)]/40 rounded px-2 py-1.5">
+              <span className="text-[var(--muted-foreground)]">Home</span>
+              <span className="font-semibold text-[var(--foreground)] tabular-nums">{pct(goals.home_to_score)}</span>
             </div>
-            <div className="flex justify-between items-center bg-gray-800/40 rounded px-2 py-1.5">
-              <span className="text-gray-400">Away</span>
-              <span className="font-semibold text-white tabular-nums">{pct(goals.away_to_score)}</span>
+            <div className="flex justify-between items-center bg-[var(--secondary)]/40 rounded px-2 py-1.5">
+              <span className="text-[var(--muted-foreground)]">Away</span>
+              <span className="font-semibold text-[var(--foreground)] tabular-nums">{pct(goals.away_to_score)}</span>
             </div>
           </div>
         </div>
@@ -193,23 +193,23 @@ function CorrectScoreSection({ goals }) {
               key={item.score}
               className={`relative flex flex-col items-center justify-center rounded-lg py-2.5 px-1 border transition-colors ${
                 isTop
-                  ? 'bg-emerald-500/15 border-emerald-500/40 ring-1 ring-emerald-500/20'
-                  : 'bg-gray-800/40 border-gray-700/50'
+                  ? 'bg-[var(--primary)]/15 border-[var(--primary)]/40 ring-1 ring-[var(--primary)]/20'
+                  : 'bg-[var(--secondary)]/40 border-[var(--border)]'
               }`}
             >
               {isTop && (
-                <span className="absolute -top-1.5 left-1/2 -translate-x-1/2 text-[9px] bg-emerald-500 text-white rounded px-1 font-semibold leading-tight">
+                <span className="absolute -top-1.5 left-1/2 -translate-x-1/2 text-[9px] bg-[var(--primary)] text-[var(--primary-foreground)] rounded px-1 font-semibold leading-tight">
                   TOP
                 </span>
               )}
-              <span className={`text-sm font-bold tabular-nums ${isTop ? 'text-emerald-300' : 'text-white'}`}>
+              <span className={`text-sm font-bold tabular-nums ${isTop ? 'text-[var(--primary)]' : 'text-[var(--foreground)]'}`}>
                 {item.score}
               </span>
-              <span className="text-[11px] text-gray-400 tabular-nums mt-0.5">{pct(item.prob, 1)}</span>
+              <span className="text-[11px] text-[var(--muted-foreground)] tabular-nums mt-0.5">{pct(item.prob, 1)}</span>
               {/* Mini probability bar */}
-              <div className="w-full mt-1.5 h-0.5 bg-gray-700 rounded-full overflow-hidden">
+              <div className="w-full mt-1.5 h-0.5 bg-[var(--muted)] rounded-full overflow-hidden">
                 <div
-                  className={`h-full rounded-full ${isTop ? 'bg-emerald-500' : 'bg-gray-500'}`}
+                  className={`h-full rounded-full ${isTop ? 'bg-[var(--primary)]' : 'bg-[var(--muted-foreground)]'}`}
                   style={{ width: `${Math.round((item.prob / maxProb) * 100)}%` }}
                 />
               </div>
@@ -229,20 +229,20 @@ function MarketsTable({ rows }) {
   return (
     <table className="w-full text-xs">
       <thead>
-        <tr className="text-gray-500">
+        <tr className="text-[var(--muted-foreground)]">
           <th className="text-left font-normal pb-1.5">Line</th>
           <th className="text-right font-normal pb-1.5">Over</th>
           <th className="text-right font-normal pb-1.5">Under</th>
         </tr>
       </thead>
-      <tbody className="divide-y divide-gray-800">
+      <tbody className="divide-y divide-[var(--border)]">
         {rows.map(({ label, over }) => (
           <tr key={label}>
-            <td className="py-1.5 text-gray-400">{label}</td>
-            <td className="py-1.5 text-right text-emerald-400 font-medium tabular-nums">
+            <td className="py-1.5 text-[var(--muted-foreground)]">{label}</td>
+            <td className="py-1.5 text-right text-[var(--primary)] font-medium tabular-nums">
               {over != null ? pct(over) : '—'}
             </td>
-            <td className="py-1.5 text-right text-red-400 font-medium tabular-nums">
+            <td className="py-1.5 text-right text-[var(--muted-foreground)] font-medium tabular-nums">
               {over != null ? pct(1 - over) : '—'}
             </td>
           </tr>
@@ -255,20 +255,20 @@ function MarketsTable({ rows }) {
 function TeamAvgRow({ homeTeam, awayTeam, homeAvg, awayAvg, totalAvg }) {
   return (
     <div className="grid grid-cols-3 gap-2 mb-4">
-      <div className="bg-gray-800/50 rounded-lg p-2.5 text-center">
-        <p className="text-[10px] text-gray-500 uppercase tracking-wider mb-1 truncate">{homeTeam}</p>
-        <p className="text-sm font-semibold text-white tabular-nums">{homeAvg ?? '—'}</p>
-        <p className="text-[10px] text-gray-600">avg / game</p>
+      <div className="bg-[var(--secondary)]/50 rounded-lg p-2.5 text-center">
+        <p className="text-[10px] text-[var(--muted-foreground)] uppercase tracking-wider mb-1 truncate">{homeTeam}</p>
+        <p className="text-sm font-semibold text-[var(--foreground)] tabular-nums">{homeAvg ?? '—'}</p>
+        <p className="text-[10px] text-[var(--muted-foreground)]/60">avg / game</p>
       </div>
-      <div className="bg-emerald-500/10 border border-emerald-500/20 rounded-lg p-2.5 text-center">
-        <p className="text-[10px] text-gray-500 uppercase tracking-wider mb-1">Expected</p>
-        <p className="text-sm font-bold text-emerald-400 tabular-nums">{totalAvg ?? '—'}</p>
-        <p className="text-[10px] text-gray-600">total</p>
+      <div className="bg-[var(--primary)]/10 border border-[var(--primary)]/25 rounded-lg p-2.5 text-center">
+        <p className="text-[10px] text-[var(--muted-foreground)] uppercase tracking-wider mb-1">Expected</p>
+        <p className="text-sm font-bold text-[var(--primary)] tabular-nums">{totalAvg ?? '—'}</p>
+        <p className="text-[10px] text-[var(--muted-foreground)]/60">total</p>
       </div>
-      <div className="bg-gray-800/50 rounded-lg p-2.5 text-center">
-        <p className="text-[10px] text-gray-500 uppercase tracking-wider mb-1 truncate">{awayTeam}</p>
-        <p className="text-sm font-semibold text-white tabular-nums">{awayAvg ?? '—'}</p>
-        <p className="text-[10px] text-gray-600">avg / game</p>
+      <div className="bg-[var(--secondary)]/50 rounded-lg p-2.5 text-center">
+        <p className="text-[10px] text-[var(--muted-foreground)] uppercase tracking-wider mb-1 truncate">{awayTeam}</p>
+        <p className="text-sm font-semibold text-[var(--foreground)] tabular-nums">{awayAvg ?? '—'}</p>
+        <p className="text-[10px] text-[var(--muted-foreground)]/60">avg / game</p>
       </div>
     </div>
   )
@@ -281,7 +281,7 @@ function CornersSection({ corners, homeTeam, awayTeam }) {
     <div>
       <SectionHeader icon="⚑" title="Corners Markets" />
       {!hasData ? (
-        <p className="text-xs text-gray-600">Insufficient data for current season.</p>
+        <p className="text-xs text-[var(--muted-foreground)]/60">Insufficient data for current season.</p>
       ) : (
         <>
           <TeamAvgRow
@@ -310,7 +310,7 @@ function CardsSection({ cards, homeTeam, awayTeam }) {
     <div>
       <SectionHeader icon="🟨" title="Cards Markets" />
       {!hasData ? (
-        <p className="text-xs text-gray-600">Insufficient data for current season.</p>
+        <p className="text-xs text-[var(--muted-foreground)]/60">Insufficient data for current season.</p>
       ) : (
         <>
           <TeamAvgRow
@@ -335,7 +335,7 @@ function CardsSection({ cards, homeTeam, awayTeam }) {
 function FormColumn({ teamName, form }) {
   return (
     <div className="flex-1 min-w-0">
-      <p className="text-[11px] font-semibold text-gray-300 truncate mb-2">{teamName}</p>
+      <p className="text-[11px] font-semibold text-[var(--foreground)] truncate mb-2">{teamName}</p>
 
       {/* Form letters */}
       {form.form?.length > 0 ? (
@@ -343,7 +343,7 @@ function FormColumn({ teamName, form }) {
           {form.form.map((r, i) => <FormBadge key={i} result={r} />)}
         </div>
       ) : (
-        <p className="text-[11px] text-gray-600 mb-3">No data</p>
+        <p className="text-[11px] text-[var(--muted-foreground)]/60 mb-3">No data</p>
       )}
 
       {/* Stats */}
@@ -363,7 +363,7 @@ function RecentFormSection({ homeTeam, awayTeam, homeForm, awayForm }) {
       <SectionHeader icon="📈" title="Recent Form (last 5)" />
       <div className="flex gap-4">
         <FormColumn teamName={homeTeam} form={homeForm} />
-        <div className="w-px bg-gray-800 self-stretch" />
+        <div className="w-px bg-[var(--border)] self-stretch" />
         <FormColumn teamName={awayTeam} form={awayForm} />
       </div>
     </div>
@@ -386,22 +386,22 @@ function H2HSection({ homeTeam, awayTeam, h2h }) {
         <div className="mb-4">
           <div className="flex h-3 rounded-full overflow-hidden mb-1.5">
             <div
-              className="bg-emerald-600"
+              className="bg-[var(--primary)]"
               style={{ width: `${(h2h.home_wins / total) * 100}%` }}
             />
             <div
-              className="bg-gray-600"
+              className="bg-[var(--muted)]"
               style={{ width: `${(h2h.draws / total) * 100}%` }}
             />
             <div
-              className="bg-red-600"
+              className="bg-[var(--muted-foreground)]"
               style={{ width: `${(h2h.away_wins / total) * 100}%` }}
             />
           </div>
           <div className="flex justify-between text-[11px]">
-            <span className="text-emerald-400 font-semibold">{h2h.home_wins} wins</span>
-            <span className="text-gray-400">{h2h.draws} draws · avg {h2h.avg_goals ?? '—'} goals</span>
-            <span className="text-red-400 font-semibold">{h2h.away_wins} wins</span>
+            <span className="text-[var(--primary)] font-semibold">{h2h.home_wins} wins</span>
+            <span className="text-[var(--muted-foreground)]">{h2h.draws} draws · avg {h2h.avg_goals ?? '—'} goals</span>
+            <span className="text-[var(--muted-foreground)] font-semibold">{h2h.away_wins} wins</span>
           </div>
         </div>
       )}
@@ -413,23 +413,23 @@ function H2HSection({ homeTeam, awayTeam, h2h }) {
             const homeWon = m.home_goals > m.away_goals
             const awayWon = m.away_goals > m.home_goals
             return (
-              <div key={i} className="flex items-center justify-between bg-gray-800/40 rounded-lg px-3 py-2 text-xs">
-                <span className={`flex-1 truncate ${homeWon ? 'text-white font-medium' : 'text-gray-400'}`}>
+              <div key={i} className="flex items-center justify-between bg-[var(--secondary)]/40 rounded-lg px-3 py-2 text-xs">
+                <span className={`flex-1 truncate ${homeWon ? 'text-[var(--foreground)] font-medium' : 'text-[var(--muted-foreground)]'}`}>
                   {m.home_team}
                 </span>
-                <span className="mx-3 tabular-nums font-bold text-white shrink-0">
+                <span className="mx-3 tabular-nums font-bold text-[var(--foreground)] shrink-0">
                   {m.home_goals ?? '?'} – {m.away_goals ?? '?'}
                 </span>
-                <span className={`flex-1 truncate text-right ${awayWon ? 'text-white font-medium' : 'text-gray-400'}`}>
+                <span className={`flex-1 truncate text-right ${awayWon ? 'text-[var(--foreground)] font-medium' : 'text-[var(--muted-foreground)]'}`}>
                   {m.away_team}
                 </span>
-                <span className="ml-3 text-gray-600 shrink-0 text-[10px]">{m.date?.slice(0, 7)}</span>
+                <span className="ml-3 text-[var(--muted-foreground)]/60 shrink-0 text-[10px]">{m.date?.slice(0, 7)}</span>
               </div>
             )
           })}
         </div>
       ) : (
-        <p className="text-sm text-gray-600">No previous meetings found.</p>
+        <p className="text-sm text-[var(--muted-foreground)]/60">No previous meetings found.</p>
       )}
     </div>
   )
@@ -440,45 +440,45 @@ function H2HSection({ homeTeam, awayTeam, h2h }) {
 // ---------------------------------------------------------------------------
 
 function aggrColorClass(v) {
-  if (v == null) return 'text-gray-400'
-  if (v > 0.5) return 'text-red-400'
-  if (v > 0.3) return 'text-amber-400'
-  return 'text-emerald-400'
+  if (v == null) return 'text-[var(--muted-foreground)]'
+  if (v > 0.5) return 'text-[var(--chart-5)]'
+  if (v > 0.3) return 'text-[var(--chart-3)]'
+  return 'text-[var(--chart-2)]'
 }
 
 function aggrBarClass(v) {
-  if (v == null) return 'bg-gray-600'
-  if (v > 0.5) return 'bg-red-500'
-  if (v > 0.3) return 'bg-amber-500'
-  return 'bg-emerald-500'
+  if (v == null) return 'bg-[var(--muted)]'
+  if (v > 0.5) return 'bg-[var(--chart-5)]'
+  if (v > 0.3) return 'bg-[var(--chart-3)]'
+  return 'bg-[var(--chart-2)]'
 }
 
 function fatigueColorClass(days) {
-  if (days == null) return 'text-gray-400'
-  if (days < 4) return 'text-red-400'
-  if (days <= 6) return 'text-amber-400'
-  return 'text-emerald-400'
+  if (days == null) return 'text-[var(--muted-foreground)]'
+  if (days < 4) return 'text-[var(--chart-5)]'
+  if (days <= 6) return 'text-[var(--chart-3)]'
+  return 'text-[var(--chart-2)]'
 }
 
 function congestionColorClass(n) {
-  if (n == null) return 'text-gray-400'
-  if (n > 5) return 'text-red-400'
-  if (n >= 3) return 'text-amber-400'
-  return 'text-emerald-400'
+  if (n == null) return 'text-[var(--muted-foreground)]'
+  if (n > 5) return 'text-[var(--chart-5)]'
+  if (n >= 3) return 'text-[var(--chart-3)]'
+  return 'text-[var(--chart-2)]'
 }
 
 function TrendIcon({ value }) {
-  if (value == null || value === 0) return <Minus className="w-3 h-3 text-gray-400 inline" />
-  if (value > 0) return <TrendingUp className="w-3 h-3 text-red-400 inline" />
-  return <TrendingDown className="w-3 h-3 text-emerald-400 inline" />
+  if (value == null || value === 0) return <Minus className="w-3 h-3 text-[var(--muted-foreground)] inline" />
+  if (value > 0) return <TrendingUp className="w-3 h-3 text-[var(--chart-5)] inline" />
+  return <TrendingDown className="w-3 h-3 text-[var(--chart-2)] inline" />
 }
 
 function TendencyCol({ teamName, t, side }) {
   if (!t) {
     return (
       <div className="flex-1 min-w-0">
-        <p className="text-[11px] font-semibold text-gray-300 truncate mb-3">{teamName}</p>
-        <p className="text-xs text-gray-600">No profile data</p>
+        <p className="text-[11px] font-semibold text-[var(--foreground)] truncate mb-3">{teamName}</p>
+        <p className="text-xs text-[var(--muted-foreground)]/60">No profile data</p>
       </div>
     )
   }
@@ -489,17 +489,17 @@ function TendencyCol({ teamName, t, side }) {
 
   return (
     <div className="flex-1 min-w-0">
-      <p className="text-[11px] font-semibold text-gray-300 truncate mb-3">{teamName}</p>
+      <p className="text-[11px] font-semibold text-[var(--foreground)] truncate mb-3">{teamName}</p>
 
       {/* Aggression bar */}
       <div className="mb-3">
         <div className="flex justify-between text-[10px] mb-1">
-          <span className="text-gray-500 uppercase tracking-wider">Aggression</span>
+          <span className="text-[var(--muted-foreground)] uppercase tracking-wider">Aggression</span>
           <span className={`font-semibold tabular-nums ${aggrColorClass(t.aggression_index)}`}>
             {t.aggression_index != null ? t.aggression_index.toFixed(2) : '—'}
           </span>
         </div>
-        <div className="h-1.5 bg-gray-800 rounded-full overflow-hidden">
+        <div className="h-1.5 bg-[var(--secondary)] rounded-full overflow-hidden">
           <div
             className={`h-full rounded-full transition-all ${aggrBarClass(t.aggression_index)}`}
             style={{ width: `${Math.round((t.aggression_index ?? 0) * 100)}%` }}
@@ -510,35 +510,35 @@ function TendencyCol({ teamName, t, side }) {
       {/* Disciplinary stats */}
       <div className="flex flex-col gap-1.5 text-xs">
         <div className="flex justify-between">
-          <span className="text-gray-500">Avg yellows</span>
-          <span className="text-white tabular-nums">
+          <span className="text-[var(--muted-foreground)]">Avg yellows</span>
+          <span className="text-[var(--foreground)] tabular-nums">
             {t.avg_yellows_per_game != null ? t.avg_yellows_per_game.toFixed(1) : '—'}/game
           </span>
         </div>
         <div className="flex justify-between">
-          <span className="text-gray-500">Avg fouls</span>
-          <span className="text-white tabular-nums">
+          <span className="text-[var(--muted-foreground)]">Avg fouls</span>
+          <span className="text-[var(--foreground)] tabular-nums">
             {t.avg_fouls_per_game != null ? t.avg_fouls_per_game.toFixed(1) : '—'}/game
           </span>
         </div>
         <div className="flex justify-between items-center">
-          <span className="text-gray-500">{cardLabel}</span>
-          <span className="flex items-center gap-1.5 tabular-nums text-white">
+          <span className="text-[var(--muted-foreground)]">{cardLabel}</span>
+          <span className="flex items-center gap-1.5 tabular-nums text-[var(--foreground)]">
             {cardAvg != null ? cardAvg.toFixed(2) : '—'}
             {showPremiumBadge && (
-              <span className="text-[9px] bg-amber-500/20 text-amber-400 border border-amber-500/30 rounded px-1 font-semibold leading-tight">
+              <span className="text-[9px] bg-[var(--chart-3)]/15 text-[var(--chart-3)] border border-[var(--chart-3)]/30 rounded px-1 font-semibold leading-tight">
                 +{t.away_card_premium.toFixed(2)}
               </span>
             )}
           </span>
         </div>
         <div className="flex justify-between items-center">
-          <span className="text-gray-500">Yellow trend</span>
+          <span className="text-[var(--muted-foreground)]">Yellow trend</span>
           <span className="flex items-center gap-1">
             <TrendIcon value={t.yellow_trend} />
             <span className={
-              t.yellow_trend > 0 ? 'text-red-400' :
-              t.yellow_trend < 0 ? 'text-emerald-400' : 'text-gray-400'
+              t.yellow_trend > 0 ? 'text-[var(--chart-5)]' :
+              t.yellow_trend < 0 ? 'text-[var(--chart-2)]' : 'text-[var(--muted-foreground)]'
             }>
               {t.yellow_trend > 0 ? 'Rising' : t.yellow_trend < 0 ? 'Falling' : 'Stable'}
             </span>
@@ -547,17 +547,17 @@ function TendencyCol({ teamName, t, side }) {
       </div>
 
       {/* Fatigue */}
-      <div className="mt-3 pt-3 border-t border-gray-800/60">
-        <p className="text-[10px] uppercase tracking-wider text-gray-500 mb-1.5">Fatigue</p>
+      <div className="mt-3 pt-3 border-t border-[var(--border)]">
+        <p className="text-[10px] uppercase tracking-wider text-[var(--muted-foreground)] mb-1.5">Fatigue</p>
         <div className="flex flex-col gap-1 text-xs">
           <div className="flex justify-between">
-            <span className="text-gray-500">Last match</span>
+            <span className="text-[var(--muted-foreground)]">Last match</span>
             <span className={`tabular-nums ${fatigueColorClass(t.days_since_last)}`}>
               {t.days_since_last != null ? `${t.days_since_last}d ago` : '—'}
             </span>
           </div>
           <div className="flex justify-between">
-            <span className="text-gray-500">Last 21 days</span>
+            <span className="text-[var(--muted-foreground)]">Last 21 days</span>
             <span className={`tabular-nums ${congestionColorClass(t.matches_last_21d)}`}>
               {t.matches_last_21d != null ? `${t.matches_last_21d} matches` : '—'}
             </span>
@@ -574,13 +574,13 @@ function TeamProfilesSection({ homeTeam, awayTeam, homeTendency, awayTendency, l
       <SectionHeader icon="🧬" title="Team Profiles" />
       {loading ? (
         <div className="flex items-center gap-2 py-4">
-          <Loader2 className="w-4 h-4 text-emerald-400 animate-spin" />
-          <span className="text-xs text-gray-500">Loading profiles…</span>
+          <Loader2 className="w-4 h-4 text-[var(--primary)] animate-spin" />
+          <span className="text-xs text-[var(--muted-foreground)]">Loading profiles…</span>
         </div>
       ) : (
         <div className="flex gap-4">
           <TendencyCol teamName={homeTeam} t={homeTendency} side="home" />
-          <div className="w-px bg-gray-800 self-stretch" />
+          <div className="w-px bg-[var(--border)] self-stretch" />
           <TendencyCol teamName={awayTeam} t={awayTendency} side="away" />
         </div>
       )}
@@ -648,25 +648,25 @@ export default function MatchPreview({ match, onClose }) {
       />
 
       {/* Modal panel */}
-      <div className="relative z-10 w-full max-w-xl bg-gray-950 border border-gray-800 rounded-2xl shadow-2xl">
+      <div className="relative z-10 w-full max-w-xl bg-[var(--card)] border border-[var(--border)] rounded-2xl shadow-2xl">
         {/* Header */}
-        <div className="flex items-start justify-between p-5 border-b border-gray-800">
+        <div className="flex items-start justify-between p-5 border-b border-[var(--border)]">
           <div className="flex-1 min-w-0">
-            <p className="text-[10px] uppercase tracking-widest text-emerald-400 font-semibold mb-1">
+            <p className="text-[10px] uppercase tracking-widest text-[var(--primary)] font-semibold mb-1">
               Match Preview
             </p>
             <div className="flex items-center gap-3">
-              <span className="text-base font-bold text-white truncate">{data?.home_canon ?? match.home_team}</span>
-              <span className="text-gray-500 font-normal shrink-0 text-sm">vs</span>
-              <span className="text-base font-bold text-white truncate">{data?.away_canon ?? match.away_team}</span>
+              <span className="text-base font-bold text-[var(--foreground)] truncate">{data?.home_canon ?? match.home_team}</span>
+              <span className="text-[var(--muted-foreground)] font-normal shrink-0 text-sm">vs</span>
+              <span className="text-base font-bold text-[var(--foreground)] truncate">{data?.away_canon ?? match.away_team}</span>
             </div>
             {match.competition && (
-              <p className="text-xs text-gray-500 mt-0.5">{match.competition}</p>
+              <p className="text-xs text-[var(--muted-foreground)] mt-0.5">{match.competition}</p>
             )}
           </div>
           <button
             onClick={onClose}
-            className="ml-4 p-1.5 text-gray-500 hover:text-white hover:bg-gray-800 rounded-lg transition-colors shrink-0"
+            className="ml-4 p-1.5 text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:bg-[var(--secondary)] rounded-lg transition-colors shrink-0"
           >
             <X className="w-4 h-4" />
           </button>
@@ -676,14 +676,14 @@ export default function MatchPreview({ match, onClose }) {
         <div className="p-5">
           {loading && (
             <div className="flex flex-col items-center justify-center py-16 gap-3">
-              <Loader2 className="w-6 h-6 text-emerald-400 animate-spin" />
-              <p className="text-sm text-gray-500">Generating analysis…</p>
+              <Loader2 className="w-6 h-6 text-[var(--primary)] animate-spin" />
+              <p className="text-sm text-[var(--muted-foreground)]">Generating analysis…</p>
             </div>
           )}
 
           {error && (
             <div className="text-center py-12">
-              <p className="text-red-400 text-sm">{error}</p>
+              <p className="text-[var(--chart-5)] text-sm">{error}</p>
             </div>
           )}
 
