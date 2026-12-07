@@ -219,7 +219,9 @@ export default function Predictions() {
                 <td className="px-4 py-2.5 text-center">
                   {row.correct === 1
                     ? <CheckCircle2 className="w-4 h-4 text-[var(--chart-2)] mx-auto" />
-                    : <XCircle className="w-4 h-4 text-[var(--chart-5)] mx-auto" />
+                    : row.correct === 0
+                    ? <XCircle className="w-4 h-4 text-[var(--chart-5)] mx-auto" />
+                    : <span className="text-[var(--muted-foreground)]/60">—</span>
                   }
                 </td>
               </tr>
