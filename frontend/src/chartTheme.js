@@ -15,9 +15,20 @@ export const CHART = {
   cream:         '#f1eee4', // --foreground
   grid:          'rgba(241,238,228,0.08)',
   axis:          '#a5aca2', // --muted-foreground
+  neutral:       '#5c655d', // muted warm grey — reference lines, de-emphasised marks
   tooltipBg:     '#1c2420', // --card
   tooltipBorder: 'rgba(241,238,228,0.13)', // hairline --border
 }
+
+// Categorical series colours — for league/group identity, NOT win/loss.
+// Kept distinct from CHART.green/red so those stay reserved for settled result.
+export const CATEGORICAL = [
+  CHART.coral,   // '#ed5238'
+  CHART.purple,  // '#9c6bdf'
+  CHART.amber,   // '#e8b64c'
+  '#7fa8b0',     // warm teal-grey — categorical only, no semantic meaning
+  '#c98a6b',     // warm tan — categorical only, no semantic meaning
+]
 
 // Spread onto <XAxis>/<YAxis>: sage mono ticks, no axis or tick lines.
 export const AXIS = {
