@@ -1,273 +1,208 @@
 match_id,match_date,match_time,league,home_team,away_team,p_home_elo,p_draw_elo,p_away_elo,p_home_ensemble,p_draw_ensemble,p_away_ensemble,predicted_outcome,is_international,teams_resolved
-558510,2026-11-30,19:45,Serie A,Cagliari,Milan,0.2769,0.2275,0.4956,0.2082,0.2433,0.5485,A,False,True
-564763,2026-11-30,20:00,Primera Division,Espanol,Getafe,0.4421,0.2428,0.3151,0.4253,0.3106,0.2641,H,False,True
-567360,2026-11-30,20:15,Primeira Liga,Sport Lisboa e Benfica,FC Famalicão,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-567359,2026-11-30,20:15,Primeira Liga,Casa Pia AC,Sporting Clube de Braga,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-560668,2026-12-01,20:00,Premier League,Coventry,Ipswich,0.4486,0.2409,0.3105,0.4181,0.2815,0.3004,H,False,True
-564855,2026-12-02,18:00,Primera Division,Sociedad,Real Madrid,0.246,0.2156,0.5384,0.174,0.2073,0.6187,A,False,True
-560664,2026-12-02,19:30,Premier League,Hull,Nott'm Forest,0.4102,0.2522,0.3377,0.2674,0.2764,0.4562,A,False,True
-560663,2026-12-02,19:30,Premier League,Liverpool,Sunderland,0.6043,0.1978,0.1978,0.7064,0.1863,0.1072,H,False,True
-560669,2026-12-02,19:30,Premier League,Man City,Leeds,0.5365,0.2161,0.2474,0.6134,0.2368,0.1498,H,False,True
-560665,2026-12-02,19:30,Premier League,Chelsea,Crystal Palace,0.5272,0.2187,0.2541,0.5643,0.2492,0.1865,H,False,True
-560666,2026-12-02,20:15,Premier League,Aston Villa,Everton,0.4832,0.231,0.2858,0.5187,0.2647,0.2166,H,False,True
-560671,2026-12-02,20:15,Premier League,Bournemouth,Brighton,0.4561,0.2387,0.3052,0.4657,0.275,0.2593,H,False,True
-560670,2026-12-02,20:15,Premier League,Newcastle,Man United,0.4347,0.2449,0.3203,0.4264,0.261,0.3127,H,False,True
-560667,2026-12-02,20:15,Premier League,Brentford,Arsenal,0.2931,0.2339,0.473,0.238,0.2611,0.5009,A,False,True
-564857,2026-12-02,20:30,Primera Division,Barcelona,Ath Madrid,0.5632,0.2089,0.228,0.6709,0.1903,0.1388,H,False,True
-555119,2026-12-03,00:30,Campeonato Brasileiro Série A,CR Vasco da Gama,EC Vitória,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-555115,2026-12-03,00:30,Campeonato Brasileiro Série A,Grêmio FBPA,Mirassol FC,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-555111,2026-12-03,00:30,Campeonato Brasileiro Série A,EC Bahia,CA Mineiro,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-555117,2026-12-03,00:30,Campeonato Brasileiro Série A,Clube do Remo,SC Corinthians Paulista,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-555113,2026-12-03,00:30,Campeonato Brasileiro Série A,Cruzeiro EC,Inter,0.2555,0.2192,0.5253,0.1593,0.2152,0.6255,A,False,False
-555114,2026-12-03,00:30,Campeonato Brasileiro Série A,CR Flamengo,Chapecoense AF,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-555110,2026-12-03,00:30,Campeonato Brasileiro Série A,CA Paranaense,São Paulo FC,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-555116,2026-12-03,00:30,Campeonato Brasileiro Série A,SE Palmeiras,Coritiba FBC,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-555112,2026-12-03,00:30,Campeonato Brasileiro Série A,RB Bragantino,Fluminense FC,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-555118,2026-12-03,00:30,Campeonato Brasileiro Série A,Santos FC,Botafogo FR,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-560662,2026-12-03,20:00,Premier League,Tottenham,Fulham,0.4354,0.2447,0.3198,0.4065,0.2923,0.3013,H,False,True
-558812,2026-12-04,19:00,Eredivisie,Telstar 1963,FC Groningen,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-565882,2026-12-04,19:30,Bundesliga,Bayern Munich,Paderborn,0.6772,0.1789,0.1439,0.7894,0.1395,0.0711,H,False,True
-559609,2026-12-04,19:45,Ligue 1,Toulouse,Paris SG,0.2577,0.2201,0.5222,0.1758,0.212,0.6122,A,False,True
-558502,2026-12-04,19:45,Serie A,Bologna,Roma,0.3002,0.2367,0.4631,0.2506,0.2494,0.5001,A,False,True
-564770,2026-12-04,20:00,Primera Division,Alaves,Espanol,0.4657,0.236,0.2983,0.4836,0.2767,0.2398,H,False,True
-561979,2026-12-04,20:00,Championship,Sheffield United,West Ham,0.3876,0.2589,0.3535,0.3033,0.2711,0.4256,A,False,True
-567365,2026-12-04,20:15,Primeira Liga,Sporting Clube de Portugal,CS Marítimo,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-561988,2026-12-05,12:30,Championship,Middlesbrough,Derby,0.6269,0.1919,0.1812,0.6785,0.2016,0.1199,H,False,True
-561984,2026-12-05,12:30,Championship,Watford,Millwall,0.3421,0.254,0.4038,0.2943,0.2723,0.4334,A,False,True
-560676,2026-12-05,12:30,Premier League,Chelsea,Liverpool,0.3247,0.2467,0.4286,0.2883,0.2691,0.4426,A,False,True
-561977,2026-12-05,12:30,Championship,Bristol City,Swansea,0.3375,0.2521,0.4104,0.3166,0.2768,0.4066,A,False,True
-561983,2026-12-05,12:30,Championship,Bolton,Blackburn,0.326,0.2473,0.4267,0.297,0.2773,0.4257,A,False,True
-564772,2026-12-05,13:00,Primera Division,Santander,La Coruna,0.47,0.2347,0.2953,0.4817,0.2655,0.2528,H,False,True
-558507,2026-12-05,14:00,Serie A,Monza,Como,0.2537,0.2185,0.5278,0.2075,0.2475,0.5451,A,False,True
-565875,2026-12-05,14:30,Bundesliga,Union Berlin,Hamburg,0.3768,0.2622,0.361,0.4158,0.2858,0.2984,H,False,True
-565881,2026-12-05,14:30,Bundesliga,Freiburg,Hoffenheim,0.5179,0.2213,0.2609,0.5165,0.2502,0.2333,H,False,True
-565877,2026-12-05,14:30,Bundesliga,Leverkusen,M'gladbach,0.6462,0.1869,0.1669,0.7268,0.1744,0.0988,H,False,True
-565883,2026-12-05,14:30,Bundesliga,Augsburg,FC Koln,0.4914,0.2287,0.2799,0.5143,0.2614,0.2243,H,False,True
-565879,2026-12-05,14:30,Bundesliga,RB Leipzig,Mainz,0.5791,0.2046,0.2163,0.6376,0.2081,0.1543,H,False,True
-561980,2026-12-05,15:00,Championship,Norwich,Wrexham,0.3946,0.2568,0.3486,0.4239,0.2698,0.3063,H,False,True
-561986,2026-12-05,15:00,Championship,Stoke,QPR,0.4347,0.2449,0.3204,0.433,0.2914,0.2756,H,False,True
-560673,2026-12-05,15:00,Premier League,Man United,Coventry,0.4626,0.2369,0.3006,0.6009,0.2357,0.1635,H,False,True
-561982,2026-12-05,15:00,Championship,Wolves,Southampton,0.3493,0.2571,0.3935,0.4381,0.2711,0.2908,H,False,True
-560679,2026-12-05,15:00,Premier League,Aston Villa,Crystal Palace,0.5848,0.2031,0.2122,0.63,0.2218,0.1483,H,False,True
-561978,2026-12-05,15:00,Championship,Cardiff,Lincoln,0.311,0.2411,0.4479,0.4859,0.2723,0.2419,H,False,True
-561985,2026-12-05,15:00,Championship,Portsmouth,West Brom,0.3676,0.265,0.3674,0.346,0.3118,0.3422,H,False,True
-561981,2026-12-05,15:00,Championship,Charlton,Birmingham,0.3104,0.2408,0.4488,0.3066,0.2906,0.4029,A,False,True
-560678,2026-12-05,15:00,Premier League,Bournemouth,Hull,0.5663,0.208,0.2257,0.6485,0.2291,0.1224,H,False,True
-560674,2026-12-05,15:00,Premier League,Leeds,Ipswich,0.5369,0.216,0.2471,0.6181,0.2331,0.1488,H,False,True
-564777,2026-12-05,15:15,Primera Division,Vallecano,Levante,0.4731,0.2339,0.293,0.4926,0.2759,0.2316,H,False,True
-558816,2026-12-05,15:30,Eredivisie,Willem II Tilburg,Feyenoord Rotterdam,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-567369,2026-12-05,15:30,Primeira Liga,CD Nacional,Sport Lisboa e Benfica,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-559606,2026-12-05,16:15,Ligue 1,Lille,Auxerre,0.5966,0.1999,0.2035,0.6557,0.2206,0.1237,H,False,True
-558501,2026-12-05,17:00,Serie A,Frosinone,Inter,0.2635,0.2223,0.5142,0.1747,0.2151,0.6102,A,False,True
-564776,2026-12-05,17:30,Primera Division,Villarreal,Sociedad,0.5098,0.2235,0.2667,0.5521,0.242,0.2059,H,False,True
-565878,2026-12-05,17:30,Bundesliga,Ein Frankfurt,Werder Bremen,0.4609,0.2374,0.3018,0.5002,0.2598,0.24,H,False,True
-560680,2026-12-05,17:30,Premier League,Nott'm Forest,Brighton,0.3466,0.2559,0.3975,0.344,0.2867,0.3693,A,False,True
-558817,2026-12-05,17:45,Eredivisie,Sparta Rotterdam,NEC,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-567368,2026-12-05,18:00,Primeira Liga,CD Santa Clara,FC Porto,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-558814,2026-12-05,19:00,Eredivisie,AZ,PSV,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-559605,2026-12-05,19:45,Ligue 1,Lens,Le Havre,0.6574,0.184,0.1586,0.7282,0.1788,0.093,H,False,True
-559611,2026-12-05,19:45,Ligue 1,Paris FC,Le Mans,0.5092,0.2237,0.2671,0.5274,0.2719,0.2007,H,False,True
-559604,2026-12-05,19:45,Ligue 1,Monaco,Angers,0.6381,0.189,0.1729,0.7206,0.1828,0.0966,H,False,True
-559610,2026-12-05,19:45,Ligue 1,Strasbourg,Lorient,0.4295,0.2465,0.324,0.4652,0.2793,0.2555,H,False,True
-558508,2026-12-05,19:45,Serie A,Napoli,Lecce,0.6392,0.1887,0.1721,0.7322,0.1774,0.0903,H,False,True
-560677,2026-12-05,20:00,Premier League,Brentford,Man City,0.3379,0.2523,0.4098,0.2752,0.269,0.4558,A,False,True
-564773,2026-12-05,20:00,Primera Division,Barcelona,Celta,0.7128,0.1699,0.1172,0.8148,0.1296,0.0556,H,False,True
-558813,2026-12-05,20:00,Eredivisie,Fortuna Sittard,PEC Zwolle,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-567372,2026-12-05,20:30,Primeira Liga,Sporting Clube de Braga,FC Arouca,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-558815,2026-12-06,11:15,Eredivisie,SC Heerenveen,SC Cambuur-Leeuwarden,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-558499,2026-12-06,11:30,Serie A,Genoa,Torino,0.4521,0.2399,0.308,0.4432,0.2926,0.2642,H,False,True
-561987,2026-12-06,12:00,Championship,Burnley,Preston,0.466,0.2359,0.2981,0.5491,0.2608,0.19,H,False,True
-564768,2026-12-06,13:00,Primera Division,Osasuna,Elche,0.427,0.2472,0.3258,0.4619,0.2779,0.2602,H,False,True
-558818,2026-12-06,13:30,Eredivisie,Go Ahead Eagles,FC Twente '65,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-558811,2026-12-06,13:30,Eredivisie,AFC Ajax,FC Utrecht,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-560675,2026-12-06,14:00,Premier League,Newcastle,Sunderland,0.5041,0.2251,0.2708,0.5346,0.265,0.2004,H,False,True
-560681,2026-12-06,14:00,Premier League,Everton,Fulham,0.4617,0.2371,0.3012,0.4427,0.29,0.2672,H,False,True
-559603,2026-12-06,14:00,Ligue 1,Troyes,Lyon,0.3236,0.2463,0.4302,0.2178,0.2541,0.5281,A,False,True
-558504,2026-12-06,14:00,Serie A,Lazio,Atalanta,0.5444,0.214,0.2416,0.5419,0.2592,0.1989,H,False,True
-565876,2026-12-06,14:30,Bundesliga,Schalke 04,Dortmund,0.2537,0.2185,0.5277,0.182,0.2301,0.5879,A,False,True
-564775,2026-12-06,15:15,Primera Division,Ath Bilbao,Real Madrid,0.2498,0.2171,0.5331,0.1994,0.2211,0.5795,A,False,True
-567366,2026-12-06,15:30,Primeira Liga,CF Estrela da Amadora,Gil Vicente FC,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-567371,2026-12-06,15:30,Primeira Liga,Rio Ave FC,Casa Pia AC,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-558810,2026-12-06,15:45,Eredivisie,ADO Den Haag,SBV Excelsior,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-559608,2026-12-06,16:15,Ligue 1,Rennes,Brest,0.4451,0.2419,0.313,0.4706,0.273,0.2563,H,False,True
-565880,2026-12-06,16:30,Bundesliga,Elversberg,Stuttgart,0.3546,0.2594,0.3861,0.2524,0.2496,0.498,A,False,True
-560672,2026-12-06,16:30,Premier League,Tottenham,Arsenal,0.2326,0.2106,0.5568,0.1859,0.2332,0.5809,A,False,True
-558500,2026-12-06,17:00,Serie A,Juventus,Udinese,0.6093,0.1966,0.1942,0.6834,0.2026,0.114,H,False,True
-564774,2026-12-06,17:30,Primera Division,Getafe,Valencia,0.4036,0.2541,0.3423,0.3555,0.3237,0.3208,H,False,True
-567370,2026-12-06,18:00,Primeira Liga,GD Estoril Praia,Vitória SC,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-558505,2026-12-06,19:45,Serie A,Milan,Parma,0.6535,0.185,0.1615,0.7315,0.1786,0.0899,H,False,True
-559607,2026-12-06,19:45,Ligue 1,Marseille,Nice,0.5075,0.2242,0.2683,0.5692,0.2368,0.1939,H,False,True
-564771,2026-12-06,20:00,Primera Division,Ath Madrid,Betis,0.5053,0.2248,0.2699,0.5621,0.2436,0.1943,H,False,True
-567373,2026-12-06,20:30,Primeira Liga,FC Famalicão,Académico de Viseu FC,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-558506,2026-12-07,17:30,Serie A,Venezia,Sassuolo,0.4667,0.2357,0.2976,0.4051,0.2667,0.3282,H,False,True
-558503,2026-12-07,19:45,Serie A,Fiorentina,Cagliari,0.4171,0.2501,0.3328,0.4604,0.2855,0.2541,H,False,True
-564769,2026-12-07,20:00,Primera Division,Sevilla,Malaga,0.5113,0.2231,0.2656,0.5782,0.2444,0.1774,H,False,True
-567367,2026-12-07,20:15,Primeira Liga,FC Alverca,Moreirense FC,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-575413,2026-12-08,17:45,UEFA Champions League,Villarreal,Sabah FK,0.5054,0.2247,0.2699,0.6486,0.2257,0.1256,H,False,False
-575414,2026-12-08,17:45,UEFA Champions League,Viking FK,Feyenoord Rotterdam,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-561994,2026-12-08,19:45,Championship,Swansea,Bolton,0.5894,0.2018,0.2088,0.6674,0.2018,0.1309,H,False,True
-561990,2026-12-08,19:45,Championship,Blackburn,Norwich,0.4024,0.2545,0.3431,0.3922,0.288,0.3198,H,False,True
-561992,2026-12-08,19:45,Championship,Wrexham,Charlton,0.5814,0.204,0.2146,0.5742,0.2598,0.1659,H,False,True
-561993,2026-12-08,19:45,Championship,Millwall,Sheffield United,0.3955,0.2565,0.3479,0.4081,0.2885,0.3035,H,False,True
-561995,2026-12-08,19:45,Championship,QPR,Wolves,0.3993,0.2554,0.3453,0.286,0.2891,0.425,A,False,True
-561991,2026-12-08,19:45,Championship,West Brom,Cardiff,0.5965,0.1999,0.2035,0.6498,0.2178,0.1323,H,False,True
-575417,2026-12-08,20:00,UEFA Champions League,Bayern Munich,SK Slavia Praha,0.6763,0.1792,0.1446,0.8076,0.1323,0.0601,H,False,False
-575419,2026-12-08,20:00,UEFA Champions League,Roma,Sporting Clube de Portugal,0.5946,0.2004,0.205,0.7633,0.1603,0.0764,H,False,False
-561996,2026-12-08,20:00,Championship,Birmingham,Watford,0.5926,0.201,0.2065,0.6224,0.2225,0.1551,H,False,True
-575415,2026-12-08,20:00,UEFA Champions League,Barcelona,Man City,0.5416,0.2147,0.2437,0.5797,0.2244,0.1959,H,False,True
-575421,2026-12-08,20:00,UEFA Champions League,PAE AEK,Galatasaray SK,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-561989,2026-12-08,20:00,Championship,West Ham,Middlesbrough,0.3862,0.2593,0.3545,0.5092,0.2629,0.2279,H,False,True
-575418,2026-12-08,20:00,UEFA Champions League,Napoli,Club Brugge KV,0.5119,0.2229,0.2652,0.6817,0.2127,0.1056,H,False,False
-575420,2026-12-08,20:00,UEFA Champions League,Man United,RB Leipzig,0.3478,0.2564,0.3958,0.3075,0.263,0.4295,A,False,True
-575416,2026-12-08,20:00,UEFA Champions League,Aston Villa,Paris SG,0.2919,0.2334,0.4747,0.2577,0.239,0.5033,A,False,True
-575423,2026-12-09,17:45,UEFA Champions League,ŠK Slovan Bratislava,FK Shakhtar Donetsk,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-575422,2026-12-09,17:45,UEFA Champions League,Betis,Como,0.3996,0.2553,0.3451,0.3352,0.2868,0.378,A,False,True
-564698,2026-12-09,19:00,Primera Division,Vallecano,Ath Bilbao,0.4242,0.248,0.3278,0.4136,0.2926,0.2938,H,False,True
-562000,2026-12-09,19:45,Championship,Derby,Bristol City,0.3914,0.2578,0.3508,0.4115,0.2895,0.2989,H,False,True
-561998,2026-12-09,19:45,Championship,Preston,Portsmouth,0.3403,0.2533,0.4065,0.3419,0.2815,0.3766,A,False,True
-561999,2026-12-09,19:45,Championship,Lincoln,Stoke,0.4433,0.2424,0.3143,0.2612,0.2836,0.4552,A,False,True
-575322,2026-12-09,20:00,UEFA Champions League,Stuttgart,Lille,0.3846,0.2598,0.3556,0.4467,0.2731,0.2802,H,False,True
-575290,2026-12-09,20:00,UEFA Champions League,PSV,Ath Madrid,0.2882,0.2319,0.4799,0.1917,0.2564,0.5519,A,False,False
-575315,2026-12-09,20:00,UEFA Champions League,Lens,FK Bodø/Glimt,0.5293,0.2181,0.2526,0.6629,0.2181,0.1189,H,False,False
-575280,2026-12-09,20:00,UEFA Champions League,Arsenal,Real Madrid,0.4615,0.2372,0.3013,0.5041,0.2687,0.2272,H,False,True
-575286,2026-12-09,20:00,UEFA Champions League,Dortmund,Inter,0.3856,0.2595,0.3549,0.3523,0.2701,0.3776,A,False,True
-575295,2026-12-09,20:00,UEFA Champions League,Liverpool,FC Porto,0.5729,0.2062,0.2209,0.7143,0.1931,0.0926,H,False,False
-561997,2026-12-09,20:00,Championship,Southampton,Burnley,0.6236,0.1928,0.1836,0.6399,0.2014,0.1587,H,False,True
-575317,2026-12-09,20:00,UEFA Champions League,LASK Linz,Fenerbahçe SK,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-565888,2026-12-11,19:30,Bundesliga,Hamburg,Schalke 04,0.4351,0.2448,0.3201,0.5208,0.2559,0.2233,H,False,True
-558491,2026-12-11,19:45,Serie A,Udinese,Frosinone,0.2966,0.2353,0.4682,0.3636,0.2741,0.3624,H,False,True
-559602,2026-12-11,19:45,Ligue 1,Auxerre,Toulouse,0.3458,0.2556,0.3987,0.3137,0.2913,0.3951,A,False,True
-562006,2026-12-11,20:00,Championship,Bolton,Wrexham,0.2801,0.2287,0.4911,0.2726,0.2532,0.4742,A,False,True
-564783,2026-12-11,20:00,Primera Division,Elche,Sevilla,0.3819,0.2606,0.3575,0.3491,0.2889,0.362,A,False,True
-567375,2026-12-11,20:15,Primeira Liga,Académico de Viseu FC,FC Arouca,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-562004,2026-12-12,12:30,Championship,QPR,Watford,0.5621,0.2091,0.2287,0.5687,0.2459,0.1854,H,False,True
-562005,2026-12-12,12:30,Championship,Stoke,West Brom,0.3886,0.2586,0.3528,0.3737,0.3081,0.3182,H,False,True
-562003,2026-12-12,12:30,Championship,Preston,Middlesbrough,0.2654,0.223,0.5115,0.2476,0.2306,0.5218,A,False,True
-564782,2026-12-12,13:00,Primera Division,Levante,Alaves,0.3927,0.2574,0.3499,0.3689,0.2947,0.3364,H,False,True
-558494,2026-12-12,14:00,Serie A,Cagliari,Venezia,0.4298,0.2464,0.3238,0.4535,0.2825,0.264,H,False,True
-565887,2026-12-12,14:30,Bundesliga,Dortmund,Augsburg,0.6069,0.1972,0.1959,0.6976,0.1839,0.1185,H,False,True
-565886,2026-12-12,14:30,Bundesliga,Stuttgart,Union Berlin,0.5961,0.2,0.2039,0.6451,0.2059,0.1489,H,False,True
-565884,2026-12-12,14:30,Bundesliga,Paderborn,Elversberg,0.4429,0.2425,0.3145,0.4446,0.2618,0.2936,H,False,True
-565890,2026-12-12,14:30,Bundesliga,FC Koln,RB Leipzig,0.2748,0.2267,0.4985,0.197,0.2147,0.5883,A,False,True
-560690,2026-12-12,15:00,Premier League,Liverpool,Leeds,0.4856,0.2303,0.2841,0.5747,0.2495,0.1759,H,False,True
-560686,2026-12-12,15:00,Premier League,Ipswich,Newcastle,0.3777,0.2619,0.3604,0.2679,0.2647,0.4674,A,False,True
-562010,2026-12-12,15:00,Championship,Sheffield United,Burnley,0.5156,0.2219,0.2625,0.443,0.2554,0.3016,H,False,True
-562002,2026-12-12,15:00,Championship,West Ham,Bristol City,0.5543,0.2113,0.2344,0.6557,0.2145,0.1298,H,False,True
-562012,2026-12-12,15:00,Championship,Cardiff,Southampton,0.2374,0.2124,0.5502,0.2115,0.2255,0.563,A,False,True
-562008,2026-12-12,15:00,Championship,Blackburn,Derby,0.5328,0.2171,0.2501,0.5135,0.2734,0.2131,H,False,True
-562009,2026-12-12,15:00,Championship,Portsmouth,Birmingham,0.3793,0.2614,0.3593,0.371,0.3018,0.3272,H,False,True
-560691,2026-12-12,15:00,Premier League,Fulham,Brentford,0.3481,0.2566,0.3954,0.3134,0.2908,0.3958,A,False,True
-562001,2026-12-12,15:00,Championship,Charlton,Swansea,0.3178,0.2439,0.4383,0.3103,0.2849,0.4048,A,False,True
-562011,2026-12-12,15:00,Championship,Wolves,Millwall,0.4969,0.2271,0.276,0.5725,0.2555,0.172,H,False,True
-564784,2026-12-12,15:15,Primera Division,Villarreal,Vallecano,0.518,0.2212,0.2608,0.544,0.2561,0.1999,H,False,True
-558804,2026-12-12,15:30,Eredivisie,FC Utrecht,Fortuna Sittard,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-567380,2026-12-12,15:30,Primeira Liga,GD Estoril Praia,CD Santa Clara,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-559596,2026-12-12,16:15,Ligue 1,Paris SG,Paris FC,0.6007,0.1988,0.2005,0.7024,0.1874,0.1102,H,False,True
-558492,2026-12-12,17:00,Serie A,Lecce,Sassuolo,0.3983,0.2557,0.346,0.3659,0.307,0.3271,H,False,True
-565892,2026-12-12,17:30,Bundesliga,M'gladbach,Ein Frankfurt,0.3285,0.2483,0.4231,0.3105,0.2715,0.418,A,False,True
-560689,2026-12-12,17:30,Premier League,Man City,Chelsea,0.5995,0.1991,0.2013,0.6757,0.1934,0.131,H,False,True
-564779,2026-12-12,17:30,Primera Division,Malaga,Barcelona,0.1427,0.1785,0.6788,0.1029,0.1582,0.7389,A,False,True
-558809,2026-12-12,17:45,Eredivisie,SC Heerenveen,Go Ahead Eagles,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-567374,2026-12-12,18:00,Primeira Liga,CS Marítimo,Rio Ave FC,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-559598,2026-12-12,19:45,Ligue 1,Brest,Troyes,0.5058,0.2246,0.2695,0.5674,0.2616,0.1711,H,False,True
-559595,2026-12-12,19:45,Ligue 1,Nice,Lens,0.3523,0.2584,0.3893,0.3028,0.2535,0.4437,A,False,True
-559597,2026-12-12,19:45,Ligue 1,Angers,Strasbourg,0.3112,0.2412,0.4476,0.2594,0.2663,0.4744,A,False,True
-559599,2026-12-12,19:45,Ligue 1,Le Havre,Le Mans,0.3033,0.238,0.4587,0.3621,0.2954,0.3424,H,False,True
-558490,2026-12-12,19:45,Serie A,Como,Bologna,0.5785,0.2047,0.2168,0.5709,0.2478,0.1813,H,False,True
-564785,2026-12-12,20:00,Primera Division,Betis,Santander,0.5071,0.2243,0.2686,0.5848,0.2422,0.173,H,False,True
-558802,2026-12-12,20:00,Eredivisie,PEC Zwolle,SBV Excelsior,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-567376,2026-12-12,20:30,Primeira Liga,Gil Vicente FC,Sporting Clube de Portugal,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-558805,2026-12-13,11:15,Eredivisie,PSV,Telstar 1963,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-558498,2026-12-13,11:30,Serie A,Lazio,Roma,0.3549,0.2595,0.3856,0.3167,0.2912,0.3921,A,False,True
-564787,2026-12-13,13:00,Primera Division,Ath Madrid,Valencia,0.6281,0.1916,0.1803,0.6882,0.1995,0.1123,H,False,True
-558803,2026-12-13,13:30,Eredivisie,FC Groningen,Feyenoord Rotterdam,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-558806,2026-12-13,13:30,Eredivisie,Willem II Tilburg,ADO Den Haag,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-558495,2026-12-13,14:00,Serie A,Inter,Torino,0.7197,0.1682,0.1121,0.8165,0.1243,0.0592,H,False,True
-560682,2026-12-13,14:00,Premier League,Sunderland,Nott'm Forest,0.3868,0.2591,0.3541,0.3265,0.2954,0.3782,A,False,True
-560688,2026-12-13,14:00,Premier League,Arsenal,Bournemouth,0.5627,0.209,0.2283,0.6501,0.2165,0.1334,H,False,True
-560685,2026-12-13,14:00,Premier League,Brighton,Everton,0.4998,0.2263,0.2739,0.4931,0.2766,0.2303,H,False,True
-559601,2026-12-13,14:00,Ligue 1,Lorient,Lille,0.3435,0.2546,0.4019,0.2722,0.2882,0.4396,A,False,True
-562007,2026-12-13,14:00,Championship,Lincoln,Norwich,0.4376,0.2441,0.3183,0.2414,0.248,0.5105,A,False,True
-565889,2026-12-13,14:30,Bundesliga,Mainz,Freiburg,0.3414,0.2537,0.4048,0.3148,0.2769,0.4083,A,False,True
-564781,2026-12-13,15:15,Primera Division,La Coruna,Ath Bilbao,0.4226,0.2485,0.3289,0.3279,0.2945,0.3777,A,False,True
-567377,2026-12-13,15:30,Primeira Liga,Casa Pia AC,CD Nacional,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-567379,2026-12-13,15:30,Primeira Liga,Moreirense FC,FC Famalicão,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-558807,2026-12-13,15:45,Eredivisie,AZ,NEC,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-559600,2026-12-13,16:15,Ligue 1,Rennes,Monaco,0.3821,0.2606,0.3573,0.375,0.2751,0.3499,H,False,True
-565891,2026-12-13,16:30,Bundesliga,Hoffenheim,Bayern Munich,0.2049,0.2004,0.5947,0.1312,0.1706,0.6982,A,False,True
-560687,2026-12-13,16:30,Premier League,Coventry,Aston Villa,0.3542,0.2592,0.3865,0.2432,0.2553,0.5014,A,False,True
-558493,2026-12-13,17:00,Serie A,Parma,Fiorentina,0.3915,0.2577,0.3508,0.3461,0.3002,0.3537,A,False,True
-564786,2026-12-13,17:30,Primera Division,Sociedad,Getafe,0.482,0.2313,0.2867,0.4905,0.2783,0.2312,H,False,True
-567378,2026-12-13,18:00,Primeira Liga,Vitória SC,FC Alverca,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-565885,2026-12-13,18:30,Bundesliga,Werder Bremen,Leverkusen,0.3097,0.2406,0.4497,0.2332,0.2407,0.5261,A,False,True
-558801,2026-12-13,19:00,Eredivisie,AFC Ajax,SC Cambuur-Leeuwarden,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-560683,2026-12-13,19:00,Premier League,Crystal Palace,Man United,0.3358,0.2514,0.4128,0.2902,0.251,0.4587,A,False,True
-558489,2026-12-13,19:45,Serie A,Napoli,Milan,0.4307,0.2461,0.3232,0.4038,0.2856,0.3106,H,False,True
-559594,2026-12-13,19:45,Ligue 1,Lyon,Marseille,0.4242,0.248,0.3278,0.4501,0.2765,0.2734,H,False,True
-564780,2026-12-13,20:00,Primera Division,Real Madrid,Osasuna,0.6911,0.1754,0.1335,0.7908,0.1427,0.0665,H,False,True
-567382,2026-12-13,20:30,Primeira Liga,FC Porto,CF Estrela da Amadora,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-558497,2026-12-14,17:30,Serie A,Atalanta,Genoa,0.5074,0.2242,0.2684,0.5578,0.2588,0.1834,H,False,True
-558496,2026-12-14,19:45,Serie A,Juventus,Monza,0.5863,0.2026,0.2111,0.6925,0.197,0.1105,H,False,True
-564778,2026-12-14,20:00,Primera Division,Espanol,Celta,0.409,0.2525,0.3385,0.359,0.3032,0.3378,H,False,True
-560684,2026-12-14,20:00,Premier League,Hull,Tottenham,0.4119,0.2517,0.3365,0.2643,0.2708,0.465,A,False,True
-567381,2026-12-14,20:15,Primeira Liga,Sport Lisboa e Benfica,Sporting Clube de Braga,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-558482,2026-12-18,17:30,Serie A,Frosinone,Lazio,0.3575,0.2606,0.3818,0.2601,0.2617,0.4782,A,False,True
-558794,2026-12-18,19:00,Eredivisie,Telstar 1963,Willem II Tilburg,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-565894,2026-12-18,19:30,Bundesliga,Bayern Munich,Werder Bremen,0.6854,0.1769,0.1378,0.7848,0.1356,0.0796,H,False,True
-558486,2026-12-18,19:45,Serie A,Lecce,Inter,0.1642,0.186,0.6498,0.1099,0.1586,0.7315,A,False,True
-562021,2026-12-18,20:00,Championship,West Brom,Sheffield United,0.4765,0.2329,0.2906,0.4822,0.278,0.2397,H,False,True
-562014,2026-12-19,12:30,Championship,Bristol City,Cardiff,0.4758,0.2331,0.2911,0.4845,0.2746,0.241,H,False,True
-562024,2026-12-19,12:30,Championship,Watford,Bolton,0.4377,0.2441,0.3183,0.4545,0.3029,0.2426,H,False,True
-562016,2026-12-19,12:30,Championship,Millwall,Charlton,0.5063,0.2245,0.2692,0.536,0.2703,0.1937,H,False,True
-562022,2026-12-19,12:30,Championship,Birmingham,West Ham,0.4215,0.2488,0.3297,0.3043,0.2847,0.4109,A,False,True
-562023,2026-12-19,12:30,Championship,Swansea,Preston,0.5703,0.2069,0.2228,0.6134,0.2249,0.1618,H,False,True
-560695,2026-12-19,12:30,Premier League,Brentford,Newcastle,0.4865,0.23,0.2834,0.4801,0.2695,0.2504,H,False,True
-564797,2026-12-19,13:00,Primera Division,Sevilla,Santander,0.3916,0.2577,0.3507,0.4746,0.2703,0.2551,H,False,True
-558480,2026-12-19,14:00,Serie A,Sassuolo,Parma,0.4491,0.2408,0.3102,0.4499,0.2975,0.2526,H,False,True
-565896,2026-12-19,14:30,Bundesliga,Leverkusen,Ein Frankfurt,0.5445,0.2139,0.2416,0.6025,0.2202,0.1773,H,False,True
-565899,2026-12-19,14:30,Bundesliga,Mainz,FC Koln,0.4652,0.2361,0.2987,0.4894,0.2752,0.2354,H,False,True
-565895,2026-12-19,14:30,Bundesliga,Elversberg,Hamburg,0.461,0.2373,0.3017,0.4009,0.2627,0.3364,H,False,True
-565901,2026-12-19,14:30,Bundesliga,Augsburg,Paderborn,0.4305,0.2462,0.3233,0.5169,0.2586,0.2245,H,False,True
-562018,2026-12-19,15:00,Championship,Derby,Lincoln,0.315,0.2427,0.4423,0.4946,0.2731,0.2324,H,False,True
-560698,2026-12-19,15:00,Premier League,Bournemouth,Coventry,0.5528,0.2117,0.2355,0.646,0.2261,0.1278,H,False,True
-562020,2026-12-19,15:00,Championship,Southampton,Blackburn,0.5668,0.2079,0.2253,0.6162,0.2323,0.1515,H,False,True
-560696,2026-12-19,15:00,Premier League,Man City,Hull,0.6282,0.1916,0.1802,0.7431,0.177,0.0799,H,False,True
-560692,2026-12-19,15:00,Premier League,Leeds,Fulham,0.5204,0.2206,0.2591,0.5064,0.2727,0.221,H,False,True
-562013,2026-12-19,15:00,Championship,Middlesbrough,Portsmouth,0.5348,0.2166,0.2486,0.5574,0.2593,0.1833,H,False,True
-562019,2026-12-19,15:00,Championship,Wrexham,QPR,0.4766,0.2329,0.2905,0.4607,0.2832,0.2561,H,False,True
-562015,2026-12-19,15:00,Championship,Norwich,Wolves,0.4088,0.2525,0.3386,0.3193,0.2725,0.4082,A,False,True
-562017,2026-12-19,15:00,Championship,Burnley,Stoke,0.35,0.2574,0.3926,0.443,0.2795,0.2775,H,False,True
-564791,2026-12-19,15:15,Primera Division,Valencia,Espanol,0.4469,0.2414,0.3117,0.4713,0.292,0.2367,H,False,True
-558800,2026-12-19,15:30,Eredivisie,SBV Excelsior,AZ,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-558479,2026-12-19,17:00,Serie A,Milan,Como,0.4131,0.2513,0.3356,0.4448,0.2821,0.2731,H,False,True
-565898,2026-12-19,17:30,Bundesliga,RB Leipzig,Dortmund,0.3791,0.2615,0.3594,0.3667,0.2689,0.3644,H,False,True
-560700,2026-12-19,17:30,Premier League,Liverpool,Tottenham,0.5673,0.2077,0.2249,0.6499,0.2149,0.1352,H,False,True
-564792,2026-12-19,17:30,Primera Division,Osasuna,Villarreal,0.3174,0.2437,0.4389,0.2721,0.2708,0.4571,A,False,True
-558793,2026-12-19,17:45,Eredivisie,Fortuna Sittard,Sparta Rotterdam,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-558481,2026-12-19,19:45,Serie A,Roma,Juventus,0.5318,0.2174,0.2508,0.5597,0.249,0.1913,H,False,True
-564793,2026-12-19,20:00,Primera Division,Barcelona,Sociedad,0.702,0.1727,0.1254,0.805,0.1246,0.0704,H,False,True
-558799,2026-12-19,20:00,Eredivisie,FC Utrecht,SC Heerenveen,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-564789,2026-12-20,00:00,Primera Division,Getafe,Levante,0.4229,0.2484,0.3287,0.426,0.3069,0.2671,H,False,True
-558798,2026-12-20,11:15,Eredivisie,NEC,ADO Den Haag,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-558484,2026-12-20,11:30,Serie A,Fiorentina,Bologna,0.34,0.2531,0.4069,0.3334,0.2979,0.3687,A,False,True
-564795,2026-12-20,13:00,Primera Division,Vallecano,Malaga,0.5129,0.2227,0.2644,0.561,0.2579,0.1811,H,False,True
-558792,2026-12-20,13:30,Eredivisie,SC Cambuur-Leeuwarden,FC Groningen,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-558797,2026-12-20,13:30,Eredivisie,Feyenoord Rotterdam,FC Twente '65,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-560694,2026-12-20,14:00,Premier League,Nott'm Forest,Everton,0.4063,0.2533,0.3404,0.3868,0.2965,0.3167,H,False,True
-558487,2026-12-20,14:00,Serie A,Torino,Cagliari,0.4167,0.2502,0.3331,0.4138,0.2993,0.2869,H,False,True
-560693,2026-12-20,14:00,Premier League,Brighton,Ipswich,0.5459,0.2136,0.2406,0.6073,0.2436,0.1492,H,False,True
-558488,2026-12-20,14:00,Serie A,Venezia,Monza,0.4475,0.2412,0.3113,0.4762,0.2742,0.2496,H,False,True
-560697,2026-12-20,14:00,Premier League,Sunderland,Crystal Palace,0.4703,0.2347,0.2951,0.4314,0.2912,0.2774,H,False,True
-565897,2026-12-20,14:30,Bundesliga,Freiburg,Stuttgart,0.435,0.2449,0.3202,0.4064,0.264,0.3296,H,False,True
-564794,2026-12-20,15:15,Primera Division,Celta,Ath Madrid,0.2721,0.2256,0.5023,0.2385,0.271,0.4905,A,False,True
-558796,2026-12-20,15:45,Eredivisie,Go Ahead Eagles,AFC Ajax,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-565900,2026-12-20,16:30,Bundesliga,Union Berlin,Hoffenheim,0.3543,0.2592,0.3865,0.32,0.2595,0.4205,A,False,True
-560699,2026-12-20,16:30,Premier League,Arsenal,Man United,0.6413,0.1882,0.1706,0.7098,0.1826,0.1077,H,False,True
-558485,2026-12-20,17:00,Serie A,Genoa,Udinese,0.4804,0.2318,0.2878,0.4587,0.2963,0.245,H,False,True
-564790,2026-12-20,17:30,Primera Division,Alaves,Elche,0.4774,0.2326,0.29,0.4956,0.2669,0.2375,H,False,True
-565893,2026-12-20,18:30,Bundesliga,Schalke 04,M'gladbach,0.4861,0.2302,0.2837,0.3757,0.2854,0.3389,H,False,True
-558795,2026-12-20,19:00,Eredivisie,PSV,PEC Zwolle,0.4308,0.2461,0.3231,0.4271,0.3165,0.2564,H,False,False
-558483,2026-12-20,19:45,Serie A,Atalanta,Napoli,0.3598,0.2616,0.3786,0.347,0.2949,0.358,A,False,True
-564796,2026-12-20,20:00,Primera Division,La Coruna,Real Madrid,0.2442,0.2149,0.5409,0.1434,0.207,0.6496,A,False,True
-560701,2026-12-21,20:00,Premier League,Chelsea,Aston Villa,0.3683,0.2648,0.367,0.37,0.2789,0.3511,H,False,True
-564788,2026-12-21,20:00,Primera Division,Ath Bilbao,Betis,0.3421,0.254,0.4039,0.3176,0.2738,0.4085,A,False,True
+558506,2026-12-07,17:30,Serie A,Venezia,Sassuolo,0.4673,0.2355,0.2972,0.4064,0.2654,0.3282,H,False,True
+558503,2026-12-07,19:45,Serie A,Fiorentina,Cagliari,0.4269,0.2472,0.3259,0.4629,0.2862,0.2509,H,False,True
+564769,2026-12-07,20:00,Primera Division,Sevilla,Malaga,0.5113,0.2231,0.2656,0.5752,0.2482,0.1766,H,False,True
+567367,2026-12-07,20:15,Primeira Liga,FC Alverca,Moreirense FC,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+575413,2026-12-08,17:45,UEFA Champions League,Villarreal,Sabah FK,0.5047,0.2249,0.2704,0.6449,0.2258,0.1292,H,False,False
+575414,2026-12-08,17:45,UEFA Champions League,Viking FK,Feyenoord Rotterdam,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+561994,2026-12-08,19:45,Championship,Swansea,Bolton,0.5889,0.2019,0.2091,0.6651,0.203,0.1319,H,False,True
+561990,2026-12-08,19:45,Championship,Blackburn,Norwich,0.403,0.2543,0.3427,0.3882,0.2909,0.321,H,False,True
+561992,2026-12-08,19:45,Championship,Wrexham,Charlton,0.5813,0.204,0.2147,0.5795,0.2579,0.1626,H,False,True
+561995,2026-12-08,19:45,Championship,QPR,Wolves,0.3987,0.2556,0.3457,0.2853,0.2909,0.4237,A,False,True
+561991,2026-12-08,19:45,Championship,West Brom,Cardiff,0.5963,0.2,0.2038,0.6544,0.2133,0.1323,H,False,True
+561993,2026-12-08,19:45,Championship,Millwall,Sheffield United,0.3957,0.2565,0.3478,0.4127,0.2882,0.2991,H,False,True
+575417,2026-12-08,20:00,UEFA Champions League,Bayern Munich,SK Slavia Praha,0.6767,0.1791,0.1442,0.809,0.1307,0.0603,H,False,False
+575419,2026-12-08,20:00,UEFA Champions League,Roma,Sporting Clube de Portugal,0.5942,0.2005,0.2052,0.7623,0.1595,0.0782,H,False,False
+561996,2026-12-08,20:00,Championship,Birmingham,Watford,0.5912,0.2013,0.2075,0.6194,0.2234,0.1572,H,False,True
+575415,2026-12-08,20:00,UEFA Champions League,Barcelona,Man City,0.5384,0.2156,0.246,0.5713,0.2307,0.198,H,False,True
+575421,2026-12-08,20:00,UEFA Champions League,PAE AEK,Galatasaray SK,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+561989,2026-12-08,20:00,Championship,West Ham,Middlesbrough,0.3864,0.2593,0.3544,0.5059,0.2664,0.2277,H,False,True
+575418,2026-12-08,20:00,UEFA Champions League,Napoli,Club Brugge KV,0.5114,0.2231,0.2655,0.6744,0.2143,0.1113,H,False,False
+575420,2026-12-08,20:00,UEFA Champions League,Man United,RB Leipzig,0.3403,0.2533,0.4065,0.2976,0.258,0.4444,A,False,True
+575416,2026-12-08,20:00,UEFA Champions League,Aston Villa,Paris SG,0.2991,0.2363,0.4646,0.2701,0.2342,0.4957,A,False,True
+575423,2026-12-09,17:45,UEFA Champions League,ŠK Slovan Bratislava,FK Shakhtar Donetsk,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+575422,2026-12-09,17:45,UEFA Champions League,Betis,Como,0.399,0.2555,0.3455,0.339,0.2874,0.3736,A,False,True
+564698,2026-12-09,19:00,Primera Division,Vallecano,Ath Bilbao,0.4244,0.2479,0.3276,0.415,0.2926,0.2924,H,False,True
+562000,2026-12-09,19:45,Championship,Derby,Bristol City,0.392,0.2576,0.3504,0.4154,0.2898,0.2948,H,False,True
+561998,2026-12-09,19:45,Championship,Preston,Portsmouth,0.3408,0.2535,0.4058,0.3404,0.2857,0.3739,A,False,True
+561999,2026-12-09,19:45,Championship,Lincoln,Stoke,0.4438,0.2423,0.3139,0.2621,0.2841,0.4538,A,False,True
+575286,2026-12-09,20:00,UEFA Champions League,Dortmund,Inter,0.3867,0.2592,0.3541,0.3471,0.27,0.3828,A,False,True
+575295,2026-12-09,20:00,UEFA Champions League,Liverpool,FC Porto,0.5804,0.2042,0.2154,0.7135,0.1912,0.0953,H,False,False
+575317,2026-12-09,20:00,UEFA Champions League,LASK Linz,Fenerbahçe SK,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+575322,2026-12-09,20:00,UEFA Champions League,Stuttgart,Lille,0.3842,0.2599,0.3559,0.4438,0.2743,0.2818,H,False,True
+575290,2026-12-09,20:00,UEFA Champions League,PSV,Ath Madrid,0.2941,0.2343,0.4716,0.1957,0.2519,0.5525,A,False,False
+575315,2026-12-09,20:00,UEFA Champions League,Lens,FK Bodø/Glimt,0.5298,0.218,0.2522,0.6636,0.2152,0.1212,H,False,False
+561997,2026-12-09,20:00,Championship,Southampton,Burnley,0.6244,0.1926,0.183,0.6418,0.2014,0.1568,H,False,True
+575280,2026-12-09,20:00,UEFA Champions League,Arsenal,Real Madrid,0.4501,0.2405,0.3094,0.4889,0.2744,0.2367,H,False,True
+565888,2026-12-11,19:30,Bundesliga,Hamburg,Schalke 04,0.4353,0.2448,0.3199,0.5247,0.257,0.2183,H,False,True
+559602,2026-12-11,19:45,Ligue 1,Auxerre,Toulouse,0.3456,0.2555,0.3989,0.3139,0.2918,0.3943,A,False,True
+558491,2026-12-11,19:45,Serie A,Udinese,Frosinone,0.2959,0.235,0.4691,0.3648,0.2739,0.3613,H,False,True
+562006,2026-12-11,20:00,Championship,Bolton,Wrexham,0.2802,0.2288,0.4911,0.2695,0.253,0.4775,A,False,True
+564783,2026-12-11,20:00,Primera Division,Elche,Sevilla,0.3819,0.2606,0.3575,0.3507,0.29,0.3592,A,False,True
+567375,2026-12-11,20:15,Primeira Liga,Académico de Viseu FC,FC Arouca,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+562004,2026-12-12,12:30,Championship,QPR,Watford,0.5609,0.2095,0.2296,0.5735,0.2453,0.1812,H,False,True
+562005,2026-12-12,12:30,Championship,Stoke,West Brom,0.3886,0.2586,0.3528,0.3819,0.3035,0.3146,H,False,True
+562003,2026-12-12,12:30,Championship,Preston,Middlesbrough,0.2655,0.223,0.5115,0.25,0.2335,0.5165,A,False,True
+564782,2026-12-12,13:00,Primera Division,Levante,Alaves,0.3927,0.2574,0.3499,0.3713,0.2955,0.3332,H,False,True
+558494,2026-12-12,14:00,Serie A,Cagliari,Venezia,0.4187,0.2496,0.3317,0.4567,0.2831,0.2603,H,False,True
+565887,2026-12-12,14:30,Bundesliga,Dortmund,Augsburg,0.607,0.1972,0.1959,0.6963,0.1833,0.1205,H,False,True
+565884,2026-12-12,14:30,Bundesliga,Paderborn,Elversberg,0.4427,0.2426,0.3147,0.4533,0.2596,0.2872,H,False,True
+565890,2026-12-12,14:30,Bundesliga,FC Koln,RB Leipzig,0.2745,0.2265,0.499,0.2015,0.2145,0.584,A,False,True
+565886,2026-12-12,14:30,Bundesliga,Stuttgart,Union Berlin,0.596,0.2001,0.2039,0.6463,0.2064,0.1473,H,False,True
+562008,2026-12-12,15:00,Championship,Blackburn,Derby,0.5328,0.2172,0.2501,0.5122,0.275,0.2127,H,False,True
+560690,2026-12-12,15:00,Premier League,Liverpool,Leeds,0.502,0.2257,0.2723,0.588,0.2435,0.1685,H,False,True
+560686,2026-12-12,15:00,Premier League,Ipswich,Newcastle,0.358,0.2608,0.3812,0.2614,0.2659,0.4726,A,False,True
+562010,2026-12-12,15:00,Championship,Sheffield United,Burnley,0.515,0.2221,0.263,0.4424,0.2561,0.3015,H,False,True
+562002,2026-12-12,15:00,Championship,West Ham,Bristol City,0.555,0.2111,0.2339,0.66,0.2124,0.1276,H,False,True
+562012,2026-12-12,15:00,Championship,Cardiff,Southampton,0.2367,0.2121,0.5512,0.2136,0.2299,0.5566,A,False,True
+562009,2026-12-12,15:00,Championship,Portsmouth,Birmingham,0.3795,0.2614,0.3592,0.3722,0.3029,0.3249,H,False,True
+560691,2026-12-12,15:00,Premier League,Fulham,Brentford,0.3475,0.2563,0.3962,0.3183,0.2898,0.3919,A,False,True
+562001,2026-12-12,15:00,Championship,Charlton,Swansea,0.3182,0.2441,0.4377,0.3099,0.2854,0.4046,A,False,True
+562011,2026-12-12,15:00,Championship,Wolves,Millwall,0.4975,0.227,0.2756,0.5735,0.2542,0.1723,H,False,True
+564784,2026-12-12,15:15,Primera Division,Villarreal,Vallecano,0.5192,0.2209,0.2599,0.5413,0.2575,0.2012,H,False,True
+567380,2026-12-12,15:30,Primeira Liga,GD Estoril Praia,CD Santa Clara,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+558804,2026-12-12,15:30,Eredivisie,FC Utrecht,Fortuna Sittard,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+559596,2026-12-12,16:15,Ligue 1,Paris SG,Paris FC,0.6003,0.1989,0.2008,0.704,0.1852,0.1108,H,False,True
+558492,2026-12-12,17:00,Serie A,Lecce,Sassuolo,0.3873,0.259,0.3537,0.3682,0.3014,0.3304,H,False,True
+565892,2026-12-12,17:30,Bundesliga,M'gladbach,Ein Frankfurt,0.3284,0.2483,0.4233,0.3102,0.2718,0.418,A,False,True
+564779,2026-12-12,17:30,Primera Division,Malaga,Barcelona,0.1383,0.177,0.6846,0.1002,0.1544,0.7454,A,False,True
+560689,2026-12-12,17:30,Premier League,Man City,Chelsea,0.6,0.199,0.201,0.6811,0.1889,0.1301,H,False,True
+558809,2026-12-12,17:45,Eredivisie,SC Heerenveen,Go Ahead Eagles,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+567374,2026-12-12,18:00,Primeira Liga,CS Marítimo,Rio Ave FC,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+559598,2026-12-12,19:45,Ligue 1,Brest,Troyes,0.5058,0.2246,0.2696,0.5644,0.2639,0.1717,H,False,True
+558490,2026-12-12,19:45,Serie A,Como,Bologna,0.5793,0.2045,0.2162,0.571,0.2486,0.1804,H,False,True
+559599,2026-12-12,19:45,Ligue 1,Le Havre,Le Mans,0.304,0.2383,0.4577,0.3651,0.2973,0.3376,H,False,True
+559595,2026-12-12,19:45,Ligue 1,Nice,Lens,0.3523,0.2584,0.3894,0.2981,0.2545,0.4473,A,False,True
+559597,2026-12-12,19:45,Ligue 1,Angers,Strasbourg,0.3116,0.2413,0.4471,0.2617,0.2644,0.4738,A,False,True
+558802,2026-12-12,20:00,Eredivisie,PEC Zwolle,SBV Excelsior,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+564785,2026-12-12,20:00,Primera Division,Betis,Santander,0.5081,0.224,0.2679,0.5852,0.2412,0.1736,H,False,True
+567376,2026-12-12,20:30,Primeira Liga,Gil Vicente FC,Sporting Clube de Portugal,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+558805,2026-12-13,11:15,Eredivisie,PSV,Telstar 1963,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+558498,2026-12-13,11:30,Serie A,Lazio,Roma,0.3544,0.2593,0.3863,0.3236,0.2889,0.3875,A,False,True
+564787,2026-12-13,13:00,Primera Division,Ath Madrid,Valencia,0.6231,0.1929,0.184,0.6883,0.196,0.1157,H,False,True
+558803,2026-12-13,13:30,Eredivisie,FC Groningen,Feyenoord Rotterdam,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+558806,2026-12-13,13:30,Eredivisie,Willem II Tilburg,ADO Den Haag,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+560682,2026-12-13,14:00,Premier League,Sunderland,Nott'm Forest,0.3796,0.2613,0.3591,0.3275,0.2947,0.3778,A,False,True
+560688,2026-12-13,14:00,Premier League,Arsenal,Bournemouth,0.5627,0.209,0.2283,0.6455,0.2198,0.1347,H,False,True
+560685,2026-12-13,14:00,Premier League,Brighton,Everton,0.5111,0.2232,0.2657,0.502,0.2796,0.2185,H,False,True
+558495,2026-12-13,14:00,Serie A,Inter,Torino,0.7198,0.1682,0.112,0.8193,0.1219,0.0588,H,False,True
+559601,2026-12-13,14:00,Ligue 1,Lorient,Lille,0.343,0.2544,0.4026,0.2724,0.2861,0.4415,A,False,True
+562007,2026-12-13,14:00,Championship,Lincoln,Norwich,0.4382,0.2439,0.3179,0.2362,0.2432,0.5205,A,False,True
+565889,2026-12-13,14:30,Bundesliga,Mainz,Freiburg,0.3415,0.2538,0.4047,0.3228,0.278,0.3993,A,False,True
+564781,2026-12-13,15:15,Primera Division,La Coruna,Ath Bilbao,0.4229,0.2484,0.3287,0.3235,0.2931,0.3834,A,False,True
+567379,2026-12-13,15:30,Primeira Liga,Moreirense FC,FC Famalicão,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+567377,2026-12-13,15:30,Primeira Liga,Casa Pia AC,CD Nacional,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+558807,2026-12-13,15:45,Eredivisie,AZ,NEC,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+559600,2026-12-13,16:15,Ligue 1,Rennes,Monaco,0.3821,0.2606,0.3573,0.3737,0.2746,0.3517,H,False,True
+565891,2026-12-13,16:30,Bundesliga,Hoffenheim,Bayern Munich,0.2048,0.2004,0.5948,0.1335,0.1724,0.6941,A,False,True
+560687,2026-12-13,16:30,Premier League,Coventry,Aston Villa,0.356,0.26,0.3841,0.2545,0.2545,0.491,A,False,True
+558493,2026-12-13,17:00,Serie A,Parma,Fiorentina,0.3912,0.2578,0.351,0.3427,0.3007,0.3567,A,False,True
+564786,2026-12-13,17:30,Primera Division,Sociedad,Getafe,0.4693,0.2349,0.2957,0.4779,0.284,0.2381,H,False,True
+567378,2026-12-13,18:00,Primeira Liga,Vitória SC,FC Alverca,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+565885,2026-12-13,18:30,Bundesliga,Werder Bremen,Leverkusen,0.3096,0.2405,0.4499,0.2312,0.239,0.5299,A,False,True
+558801,2026-12-13,19:00,Eredivisie,AFC Ajax,SC Cambuur-Leeuwarden,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+560683,2026-12-13,19:00,Premier League,Crystal Palace,Man United,0.3377,0.2522,0.4101,0.2889,0.2538,0.4573,A,False,True
+559594,2026-12-13,19:45,Ligue 1,Lyon,Marseille,0.424,0.2481,0.3279,0.4503,0.2746,0.275,H,False,True
+558489,2026-12-13,19:45,Serie A,Napoli,Milan,0.4213,0.2489,0.3299,0.3887,0.2943,0.317,H,False,True
+564780,2026-12-13,20:00,Primera Division,Real Madrid,Osasuna,0.6988,0.1735,0.1277,0.8057,0.1325,0.0618,H,False,True
+567382,2026-12-13,20:30,Primeira Liga,FC Porto,CF Estrela da Amadora,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+558497,2026-12-14,17:30,Serie A,Atalanta,Genoa,0.5186,0.2211,0.2603,0.5649,0.2571,0.178,H,False,True
+558496,2026-12-14,19:45,Serie A,Juventus,Monza,0.5869,0.2025,0.2106,0.6877,0.1993,0.1129,H,False,True
+564778,2026-12-14,20:00,Primera Division,Espanol,Celta,0.4075,0.2529,0.3395,0.3555,0.3054,0.3392,H,False,True
+560684,2026-12-14,20:00,Premier League,Hull,Tottenham,0.412,0.2516,0.3364,0.274,0.2773,0.4487,A,False,True
+567381,2026-12-14,20:15,Primeira Liga,Sport Lisboa e Benfica,Sporting Clube de Braga,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+558482,2026-12-18,17:30,Serie A,Frosinone,Lazio,0.3582,0.2609,0.3809,0.2586,0.2583,0.4831,A,False,True
+558794,2026-12-18,19:00,Eredivisie,Telstar 1963,Willem II Tilburg,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+565894,2026-12-18,19:30,Bundesliga,Bayern Munich,Werder Bremen,0.6855,0.1768,0.1376,0.7871,0.1342,0.0786,H,False,True
+558486,2026-12-18,19:45,Serie A,Lecce,Inter,0.1587,0.184,0.6573,0.1025,0.1543,0.7432,A,False,True
+562021,2026-12-18,20:00,Championship,West Brom,Sheffield United,0.4768,0.2328,0.2904,0.4892,0.2745,0.2363,H,False,True
+560695,2026-12-19,12:30,Premier League,Brentford,Newcastle,0.4773,0.2327,0.29,0.4633,0.2786,0.2581,H,False,True
+562023,2026-12-19,12:30,Championship,Swansea,Preston,0.5698,0.2071,0.2232,0.6124,0.226,0.1616,H,False,True
+562022,2026-12-19,12:30,Championship,Birmingham,West Ham,0.4204,0.2491,0.3305,0.3036,0.2841,0.4123,A,False,True
+562014,2026-12-19,12:30,Championship,Bristol City,Cardiff,0.4754,0.2332,0.2914,0.4801,0.276,0.2439,H,False,True
+562024,2026-12-19,12:30,Championship,Watford,Bolton,0.4384,0.2439,0.3178,0.4486,0.3129,0.2385,H,False,True
+562016,2026-12-19,12:30,Championship,Millwall,Charlton,0.5057,0.2247,0.2697,0.5359,0.2705,0.1936,H,False,True
+564797,2026-12-19,13:00,Primera Division,Sevilla,Santander,0.3915,0.2577,0.3507,0.4713,0.2724,0.2563,H,False,True
+558480,2026-12-19,14:00,Serie A,Sassuolo,Parma,0.4502,0.2404,0.3094,0.4503,0.2968,0.2529,H,False,True
+565901,2026-12-19,14:30,Bundesliga,Augsburg,Paderborn,0.4307,0.2461,0.3232,0.5186,0.2577,0.2236,H,False,True
+565899,2026-12-19,14:30,Bundesliga,Mainz,FC Koln,0.4655,0.236,0.2985,0.4926,0.2742,0.2332,H,False,True
+565895,2026-12-19,14:30,Bundesliga,Elversberg,Hamburg,0.4609,0.2373,0.3017,0.4005,0.2646,0.3349,H,False,True
+565896,2026-12-19,14:30,Bundesliga,Leverkusen,Ein Frankfurt,0.5442,0.214,0.2418,0.6025,0.2215,0.1759,H,False,True
+562013,2026-12-19,15:00,Championship,Middlesbrough,Portsmouth,0.5354,0.2164,0.2481,0.5568,0.2609,0.1823,H,False,True
+562019,2026-12-19,15:00,Championship,Wrexham,QPR,0.4772,0.2327,0.2901,0.4619,0.2851,0.2531,H,False,True
+562015,2026-12-19,15:00,Championship,Norwich,Wolves,0.4083,0.2527,0.339,0.3184,0.2754,0.4063,A,False,True
+562017,2026-12-19,15:00,Championship,Burnley,Stoke,0.3502,0.2575,0.3923,0.4442,0.2766,0.2792,H,False,True
+562018,2026-12-19,15:00,Championship,Derby,Lincoln,0.315,0.2427,0.4423,0.5014,0.2691,0.2295,H,False,True
+560696,2026-12-19,15:00,Premier League,Man City,Hull,0.6365,0.1894,0.1741,0.7589,0.1654,0.0756,H,False,True
+560692,2026-12-19,15:00,Premier League,Leeds,Fulham,0.5096,0.2236,0.2669,0.486,0.2803,0.2337,H,False,True
+562020,2026-12-19,15:00,Championship,Southampton,Blackburn,0.5676,0.2077,0.2247,0.618,0.2313,0.1507,H,False,True
+560698,2026-12-19,15:00,Premier League,Bournemouth,Coventry,0.5395,0.2153,0.2452,0.6328,0.2344,0.1328,H,False,True
+564791,2026-12-19,15:15,Primera Division,Valencia,Espanol,0.4484,0.241,0.3107,0.4644,0.3015,0.2341,H,False,True
+558800,2026-12-19,15:30,Eredivisie,SBV Excelsior,AZ,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+558479,2026-12-19,17:00,Serie A,Milan,Como,0.4231,0.2483,0.3286,0.4541,0.2789,0.2671,H,False,True
+564792,2026-12-19,17:30,Primera Division,Osasuna,Villarreal,0.3174,0.2437,0.4389,0.2732,0.2716,0.4552,A,False,True
+560700,2026-12-19,17:30,Premier League,Liverpool,Tottenham,0.5752,0.2056,0.2192,0.6598,0.2098,0.1304,H,False,True
+565898,2026-12-19,17:30,Bundesliga,RB Leipzig,Dortmund,0.3791,0.2615,0.3594,0.364,0.2702,0.3657,A,False,True
+558793,2026-12-19,17:45,Eredivisie,Fortuna Sittard,Sparta Rotterdam,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+567388,2026-12-19,18:00,Primeira Liga,FC Alverca,Gil Vicente FC,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+558481,2026-12-19,19:45,Serie A,Roma,Juventus,0.5313,0.2175,0.2511,0.5595,0.2492,0.1912,H,False,True
+558799,2026-12-19,20:00,Eredivisie,FC Utrecht,SC Heerenveen,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+564793,2026-12-19,20:00,Primera Division,Barcelona,Sociedad,0.713,0.1699,0.1171,0.8172,0.118,0.0648,H,False,True
+567391,2026-12-19,20:30,Primeira Liga,FC Arouca,Casa Pia AC,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+558798,2026-12-20,11:15,Eredivisie,NEC,ADO Den Haag,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+558484,2026-12-20,11:30,Serie A,Fiorentina,Bologna,0.34,0.2532,0.4068,0.3378,0.2986,0.3636,A,False,True
+564795,2026-12-20,13:00,Primera Division,Vallecano,Malaga,0.5128,0.2227,0.2645,0.558,0.2601,0.1818,H,False,True
+558797,2026-12-20,13:30,Eredivisie,Feyenoord Rotterdam,FC Twente '65,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+558792,2026-12-20,13:30,Eredivisie,SC Cambuur-Leeuwarden,FC Groningen,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+558488,2026-12-20,14:00,Serie A,Venezia,Monza,0.4493,0.2407,0.31,0.4743,0.2762,0.2495,H,False,True
+560697,2026-12-20,14:00,Premier League,Sunderland,Crystal Palace,0.4725,0.234,0.2934,0.4307,0.2928,0.2765,H,False,True
+560693,2026-12-20,14:00,Premier League,Brighton,Ipswich,0.5591,0.21,0.2309,0.6197,0.2392,0.1411,H,False,True
+558487,2026-12-20,14:00,Serie A,Torino,Cagliari,0.4269,0.2472,0.3259,0.4259,0.2991,0.275,H,False,True
+560694,2026-12-20,14:00,Premier League,Nott'm Forest,Everton,0.417,0.2501,0.3329,0.391,0.2963,0.3127,H,False,True
+565897,2026-12-20,14:30,Bundesliga,Freiburg,Stuttgart,0.4349,0.2449,0.3202,0.4049,0.2657,0.3294,H,False,True
+564794,2026-12-20,15:15,Primera Division,Celta,Ath Madrid,0.2773,0.2276,0.4951,0.2503,0.2681,0.4816,A,False,True
+567390,2026-12-20,15:30,Primeira Liga,CD Nacional,Moreirense FC,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+558796,2026-12-20,15:45,Eredivisie,Go Ahead Eagles,AFC Ajax,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+560699,2026-12-20,16:30,Premier League,Arsenal,Man United,0.6481,0.1864,0.1655,0.7127,0.1834,0.1039,H,False,True
+565900,2026-12-20,16:30,Bundesliga,Union Berlin,Hoffenheim,0.3545,0.2593,0.3862,0.3189,0.26,0.4211,A,False,True
+558485,2026-12-20,17:00,Serie A,Genoa,Udinese,0.4803,0.2318,0.2879,0.4581,0.2976,0.2443,H,False,True
+564790,2026-12-20,17:30,Primera Division,Alaves,Elche,0.4775,0.2326,0.2899,0.4965,0.2666,0.2369,H,False,True
+564789,2026-12-20,17:30,Primera Division,Getafe,Levante,0.4246,0.2479,0.3275,0.4274,0.3038,0.2688,H,False,True
+567386,2026-12-20,18:00,Primeira Liga,CF Estrela da Amadora,CS Marítimo,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+565893,2026-12-20,18:30,Bundesliga,Schalke 04,M'gladbach,0.486,0.2302,0.2838,0.3855,0.2872,0.3273,H,False,True
+558795,2026-12-20,19:00,Eredivisie,PSV,PEC Zwolle,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+558483,2026-12-20,19:45,Serie A,Atalanta,Napoli,0.3679,0.2649,0.3672,0.3543,0.2928,0.3529,H,False,True
+564796,2026-12-20,20:00,Primera Division,La Coruna,Real Madrid,0.2367,0.2121,0.5513,0.1355,0.1942,0.6703,A,False,True
+567389,2026-12-20,20:30,Primeira Liga,CD Santa Clara,Vitória SC,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+567383,2026-12-21,18:45,Primeira Liga,Rio Ave FC,Sport Lisboa e Benfica,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+564788,2026-12-21,20:00,Primera Division,Ath Bilbao,Betis,0.3418,0.2539,0.4042,0.3197,0.2742,0.4061,A,False,True
+560701,2026-12-21,20:00,Premier League,Chelsea,Aston Villa,0.3673,0.2649,0.3678,0.3775,0.2781,0.3444,H,False,True
+567387,2026-12-21,20:45,Primeira Liga,FC Famalicão,FC Porto,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+567384,2026-12-22,18:45,Primeira Liga,Sporting Clube de Braga,Académico de Viseu FC,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+567385,2026-12-22,20:45,Primeira Liga,Sporting Clube de Portugal,GD Estoril Praia,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+562026,2026-12-26,12:30,Championship,Sheffield United,Middlesbrough,0.3502,0.2575,0.3923,0.3344,0.2777,0.3879,A,False,True
+562025,2026-12-26,12:30,Championship,Bolton,Burnley,0.3744,0.2629,0.3627,0.306,0.273,0.421,A,False,True
+560702,2026-12-26,12:30,Premier League,Aston Villa,Leeds,0.4427,0.2426,0.3147,0.4845,0.2711,0.2445,H,False,True
+562030,2026-12-26,15:00,Championship,Wolves,Swansea,0.4391,0.2437,0.3173,0.5401,0.2655,0.1944,H,False,True
+560711,2026-12-26,15:00,Premier League,Ipswich,Brentford,0.3254,0.247,0.4276,0.2371,0.2635,0.4994,A,False,True
+562036,2026-12-26,15:00,Championship,Charlton,Southampton,0.2485,0.2165,0.535,0.2264,0.2421,0.5315,A,False,True
+562032,2026-12-26,15:00,Championship,Stoke,Wrexham,0.3885,0.2586,0.3529,0.3776,0.2916,0.3308,H,False,True
+562028,2026-12-26,15:00,Championship,Blackburn,Birmingham,0.3787,0.2616,0.3597,0.3888,0.2993,0.3119,H,False,True
+560709,2026-12-26,15:00,Premier League,Tottenham,Bournemouth,0.3281,0.2481,0.4238,0.2936,0.2831,0.4233,A,False,True
+562034,2026-12-26,15:00,Championship,Lincoln,West Brom,0.4015,0.2547,0.3438,0.235,0.2735,0.4915,A,False,True
+560705,2026-12-26,15:00,Premier League,Everton,Sunderland,0.4957,0.2275,0.2768,0.5314,0.271,0.1976,H,False,True
+562035,2026-12-26,15:00,Championship,Preston,Derby,0.433,0.2454,0.3216,0.4075,0.2832,0.3092,H,False,True
+562031,2026-12-26,15:00,Championship,QPR,Bristol City,0.513,0.2226,0.2644,0.4788,0.2783,0.2429,H,False,True
+562027,2026-12-26,15:00,Championship,Portsmouth,Watford,0.5448,0.2138,0.2413,0.5435,0.2541,0.2024,H,False,True
+560708,2026-12-26,15:00,Premier League,Fulham,Brighton,0.342,0.254,0.404,0.3299,0.2884,0.3817,A,False,True
+562033,2026-12-26,15:00,Championship,Cardiff,Millwall,0.3474,0.2563,0.3963,0.3209,0.2765,0.4026,A,False,True
+562029,2026-12-26,15:00,Championship,West Ham,Norwich,0.4657,0.236,0.2983,0.5723,0.2479,0.1798,H,False,True
+560710,2026-12-26,17:30,Premier League,Hull,Liverpool,0.2938,0.2341,0.4721,0.1993,0.2462,0.5546,A,False,True
+560707,2026-12-26,20:00,Premier League,Newcastle,Man City,0.3002,0.2367,0.463,0.2347,0.2386,0.5268,A,False,True
+560706,2026-12-27,14:00,Premier League,Coventry,Chelsea,0.4143,0.2509,0.3348,0.285,0.2575,0.4575,A,False,True
+567395,2026-12-27,15:30,Primeira Liga,CD Santa Clara,CF Estrela da Amadora,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+560703,2026-12-27,16:30,Premier League,Man United,Nott'm Forest,0.4443,0.2421,0.3135,0.5081,0.266,0.2259,H,False,True
+560704,2026-12-27,19:00,Premier League,Crystal Palace,Arsenal,0.1773,0.1906,0.6321,0.1281,0.1802,0.6917,A,False,True
+567399,2026-12-28,18:00,Primeira Liga,CS Marítimo,Sporting Clube de Braga,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+567398,2026-12-28,18:45,Primeira Liga,Gil Vicente FC,FC Arouca,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False
+567394,2026-12-28,20:45,Primeira Liga,FC Porto,CD Nacional,0.4308,0.2461,0.3231,0.4242,0.3123,0.2635,H,False,False

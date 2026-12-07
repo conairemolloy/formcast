@@ -1,87 +1,87 @@
 team,elo_rating
 Bayern Munich,2046.39
-Barcelona,2025.81
-Arsenal,1998.63
+Barcelona,2030.83
 Inter,1996.86
+Arsenal,1995.49
 Paris SG,1987.99
-Real Madrid,1957.88
-Man City,1949.27
+Real Madrid,1964.01
+Man City,1954.37
 Dortmund,1921.07
 Roma,1915.36
-Liverpool,1886.56
+Liverpool,1889.8
 Leverkusen,1883.29
-Ath Madrid,1876.35
-Milan,1865.86
+Milan,1871.91
+Ath Madrid,1871.34
 Como,1858.11
 Lazio,1856.37
 RB Leipzig,1856.3
 Napoli,1851.42
-Bournemouth,1838.71
+Bournemouth,1836.98
 Juventus,1834.71
 Lille,1826.03
-Aston Villa,1816.55
+Aston Villa,1823.48
+Brighton,1814.36
 Monaco,1813.66
-Brighton,1812.64
 Stuttgart,1812.01
 Lens,1809.25
+Brentford,1808.0
+Celtic,1806.65
 Lyon,1805.55
-Brentford,1804.87
 Betis,1804.77
 Marseille,1802.82
-Celtic,1802.75
 Freiburg,1791.22
 Villarreal,1790.71
-Atalanta,1779.81
-Rangers,1779.16
-Leeds,1774.77
-Man United,1772.35
+Atalanta,1786.52
+Rangers,1782.98
+Newcastle,1770.5
+Leeds,1769.68
 Bologna,1769.01
+Man United,1763.1
 Rennes,1762.68
-Newcastle,1761.25
-Chelsea,1755.89
+Chelsea,1762.2
 Ein Frankfurt,1754.85
 Paris FC,1746.85
-Everton,1745.61
+Everton,1738.69
 Strasbourg,1736.15
 Brest,1734.38
-Nott'm Forest,1731.74
 Toulouse,1731.68
-Fulham,1720.54
+Nott'm Forest,1728.99
+Fulham,1721.47
 Nice,1720.5
 Hoffenheim,1720.05
 Augsburg,1719.94
-Tottenham,1711.49
 Ath Bilbao,1711.11
+Tottenham,1710.55
 Werder Bremen,1706.32
+Hearts,1705.67
 Mainz,1705.61
 Lorient,1701.39
-Hearts,1701.25
 Vallecano,1700.84
-Sociedad,1693.44
 Frosinone,1689.98
 Sevilla,1689.28
 Celta,1687.34
+Sociedad,1687.31
 Valencia,1684.55
 Alaves,1683.59
 Genoa,1679.19
 Fiorentina,1678.28
 Torino,1663.53
-Crystal Palace,1661.04
-Cagliari,1661.03
 Hamburg,1659.35
+Cagliari,1654.98
+Crystal Palace,1654.74
 Almeria,1652.54
+Getafe,1652.1
 Santander,1651.43
-Getafe,1650.97
-Espanol,1650.35
+Espanol,1649.22
 Auxerre,1645.96
 Mallorca,1645.76
 Wolfsburg,1645.35
 Osasuna,1644.43
 Castellon,1643.14
-Sunderland,1642.57
 Levante,1641.68
 Union Berlin,1641.07
 Udinese,1641.02
+Sunderland,1639.33
 FC Koln,1637.32
 M'gladbach,1637.23
 Girona,1636.37
@@ -93,18 +93,18 @@ Paderborn,1627.45
 Parma,1621.01
 St Etienne,1619.01
 Elversberg,1618.56
+Coventry,1618.43
 Palermo,1616.99
 Venezia,1610.1
-Coventry,1608.61
 La Coruna,1608.25
 Wolves,1605.42
 Southampton,1602.81
-Lecce,1601.06
-Ipswich,1599.43
 Reims,1596.64
 Las Palmas,1596.2
+Lecce,1594.34
 Eibar,1593.07
 Monza,1591.08
+Ipswich,1589.61
 Schalke 04,1584.13
 Le Mans,1584.01
 Angers,1579.55
@@ -113,17 +113,17 @@ Troyes,1576.33
 Heidenheim,1572.33
 Hannover,1567.5
 Le Havre,1564.89
-Falkirk,1560.38
+Motherwell,1560.13
 Middlesbrough,1559.82
-Motherwell,1558.95
-Hull,1556.91
+Hull,1559.67
+Falkirk,1559.21
 Siena,1554.64
 Montpellier,1554.13
-Oviedo,1550.21
+Hibernian,1553.95
 Nurnberg,1548.66
 St Pauli,1547.67
+Oviedo,1547.3
 Granada,1545.48
-Hibernian,1544.44
 Malaga,1541.88
 Magdeburg,1541.68
 Metz,1541.41
@@ -133,9 +133,9 @@ Cordoba,1537.85
 Cremonese,1532.02
 Modena,1528.67
 Merida,1526.85
-Dundee United,1526.72
 Rodez,1525.42
 Murcia,1525.05
+Dundee United,1522.89
 Ciudad de Murcia,1522.41
 M'Gladbach,1522.03
 Bochum,1519.71
@@ -163,36 +163,35 @@ Besancon,1486.27
 Charleville,1484.81
 Sheffield United,1483.56
 Ascoli,1482.57
-Avellino,1482.45
 Holstein Kiel,1481.95
 Beauvais,1481.7
 Inverness C,1481.68
 Nancy,1480.92
 Darmstadt,1480.8
 Real Madrid B,1480.02
-Aberdeen,1478.91
+Catanzaro,1478.53
 Dunkerque,1478.27
 Trapani,1477.25
 Fortuna Dusseldorf,1476.04
+Aberdeen,1474.49
+Avellino,1473.14
 Leganes,1472.94
 Stoke,1472.51
 Ein Trier,1472.07
 QPR,1472.01
-Dundee,1470.72
 Dijon,1470.71
-Catanzaro,1469.22
+Celta B,1470.71
 Guadalajara,1469.07
 Ponferradina,1468.15
 Valladolid,1467.88
-Celta B,1467.8
 Ath Madrid B,1467.52
 Pontevedra,1467.18
 Millwall,1467.14
 Karlsruhe,1466.91
+Dundee,1466.83
 Villareal,1466.35
 Amorebieta,1466.06
 UCAM Murcia,1465.32
-Kilmarnock,1464.29
 Arezzo,1464.21
 Kaiserslautern ,1464.2
 Cesena,1463.85
@@ -203,7 +202,6 @@ Portsmouth,1462.94
 Perpignan,1462.47
 Blackburn,1461.88
 Eldense,1461.6
-St Johnstone,1460.36
 Gutersloh,1460.08
 Evian Thonon Gaillard,1459.14
 Rimini,1458.61
@@ -212,10 +210,12 @@ Mirandes,1456.94
 Tenerife,1456.5
 Brescia,1455.65
 Leonesa,1454.95
+Kilmarnock,1454.78
 Llagostera,1454.61
 Reggina,1454.5
 Foggia,1453.47
 Lubeck,1452.95
+St Mirren,1451.84
 Salernitana,1451.67
 Real Union,1451.51
 Erfurt,1451.47
@@ -227,6 +227,7 @@ Braunschweig,1445.67
 Aachen,1445.66
 Aalen,1445.49
 Juve Stabia,1445.22
+St Johnstone,1444.85
 Luton,1443.29
 Numancia,1442.98
 Benevento,1440.85
@@ -235,7 +236,6 @@ Partick,1439.82
 Sochaux,1439.77
 Carrarese,1436.8
 Greuther Furth,1436.42
-St Mirren,1436.34
 Villarreal B,1435.81
 Perugia,1435.47
 Guingamp,1435.42
