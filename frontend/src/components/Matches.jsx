@@ -41,23 +41,23 @@ function pair(h, a) {
 }
 
 function Cards({ yellows, reds }) {
-  if (isBlank(yellows) && isBlank(reds)) return <span className="text-gray-600">—</span>
+  if (isBlank(yellows) && isBlank(reds)) return <span className="text-[var(--muted-foreground)]/60">—</span>
   const y = isBlank(yellows) ? 0 : yellows
   const r = isBlank(reds) ? 0 : reds
   return (
     <span>
       {y > 0 && <span>{y}🟨</span>}
-      {y === 0 && <span className="text-gray-500">0🟨</span>}
+      {y === 0 && <span className="text-[var(--muted-foreground)]">0🟨</span>}
       {' '}
       {r > 0 && <span>{r}🟥</span>}
-      {r === 0 && <span className="text-gray-600">0🟥</span>}
+      {r === 0 && <span className="text-[var(--muted-foreground)]/60">0🟥</span>}
     </span>
   )
 }
 
 function rowBorderStyle(result) {
-  if (result === 'H') return { borderLeft: '3px solid rgba(16, 185, 129, 0.5)' }
-  if (result === 'A') return { borderLeft: '3px solid rgba(239, 68, 68, 0.4)' }
+  if (result === 'H') return { borderLeft: '3px solid color-mix(in srgb, var(--chart-2) 45%, transparent)' }
+  if (result === 'A') return { borderLeft: '3px solid color-mix(in srgb, var(--chart-5) 40%, transparent)' }
   return { borderLeft: '3px solid transparent' }
 }
 
@@ -102,7 +102,7 @@ export default function Matches() {
     !isBlank(r.home_reds) || !isBlank(r.away_reds)
 
   return (
-    <div className="space-y-4">
+    <div className="fc-page space-y-4">
       <div className="flex flex-col sm:flex-row sm:items-center gap-3">
         <div className="flex gap-1 flex-wrap">
           {LEAGUES.map(({ id, label }) => (
@@ -111,8 +111,8 @@ export default function Matches() {
               onClick={() => setLeague(id)}
               className={`px-3 py-1.5 rounded text-sm font-medium transition-colors ${
                 league === id
-                  ? 'bg-emerald-500/20 text-emerald-400'
-                  : 'text-gray-400 hover:text-white hover:bg-gray-800'
+                  ? 'bg-[var(--primary)]/12 text-[var(--primary)] border border-[var(--primary)]/30'
+                  : 'bg-[var(--card)] text-[var(--muted-foreground)] border border-[var(--border)] hover:text-[var(--foreground)]'
               }`}
             >
               {label}
@@ -122,7 +122,7 @@ export default function Matches() {
         <select
           value={season ?? ''}
           onChange={e => setSeason(e.target.value || null)}
-          className="bg-gray-800 border border-gray-700 rounded px-3 py-1.5 text-sm text-white focus:outline-none focus:border-emerald-500"
+          className="fc-input rounded px-3 py-1.5 text-sm [color-scheme:dark]"
         >
           {SEASONS.map(({ id, label }) => (
             <option key={label} value={id ?? ''}>{label}</option>
@@ -133,50 +133,50 @@ export default function Matches() {
           placeholder="Search team…"
           value={teamSearch}
           onChange={e => setTeamSearch(e.target.value)}
-          className="bg-gray-800 border border-gray-700 rounded px-3 py-1.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-emerald-500 w-full sm:w-48"
+          className="fc-input rounded px-3 py-1.5 text-sm w-full sm:w-48"
         />
       </div>
 
       {!loading && !error && (
-        <p className="text-xs text-gray-500">
+        <p className="text-xs text-[var(--muted-foreground)]">
           Showing{' '}
-          <span className="text-white font-medium">{rows.length}</span>
+          <span className="text-[var(--foreground)] font-medium">{rows.length}</span>
           {teamSearch.trim() && filtered.length !== rows.length
-            ? <> (<span className="text-white font-medium">{filtered.length}</span> matching search)</>
+            ? <> (<span className="text-[var(--foreground)] font-medium">{filtered.length}</span> matching search)</>
             : ''}{' '}
           matches
         </p>
       )}
 
       {loading && (
-        <div className="flex justify-center py-16 text-gray-500">
+        <div className="flex justify-center py-16 text-[var(--muted-foreground)]">
           <Loader2 className="animate-spin w-6 h-6" />
         </div>
       )}
 
       {error && (
-        <div className="text-red-400 text-sm py-4">{error}</div>
+        <div className="text-[var(--chart-5)] text-sm py-4">{error}</div>
       )}
 
       {!loading && !error && Array.isArray(filtered) && (
-        <div className="overflow-x-auto rounded-lg border border-gray-800 mb-2">
+        <div className="fc-card overflow-x-auto mb-2">
           <table className="w-full text-sm">
             <thead>
-              <tr className="border-b border-gray-800 bg-gray-900/60">
-                <th className="text-left px-3 py-2.5 text-gray-400 font-medium whitespace-nowrap">Date</th>
-                <th className="text-right px-3 py-2.5 text-gray-400 font-medium">Home</th>
-                <th className="text-center px-3 py-2.5 text-gray-400 font-medium">Score</th>
-                <th className="text-left px-3 py-2.5 text-gray-400 font-medium">Away</th>
-                <th className="text-center px-3 py-2.5 text-gray-400 font-medium whitespace-nowrap">Shots H-A</th>
-                <th className="text-center px-3 py-2.5 text-gray-400 font-medium whitespace-nowrap">On Target H-A</th>
-                <th className="text-center px-3 py-2.5 text-gray-400 font-medium whitespace-nowrap">Corners H-A</th>
-                <th className="text-center px-3 py-2.5 text-gray-400 font-medium whitespace-nowrap">Cards H / A</th>
+              <tr className="border-b border-[var(--border)] bg-[var(--card)]">
+                <th className="text-left px-3 py-2.5 text-[var(--muted-foreground)] font-medium whitespace-nowrap">Date</th>
+                <th className="text-right px-3 py-2.5 text-[var(--muted-foreground)] font-medium">Home</th>
+                <th className="text-center px-3 py-2.5 text-[var(--muted-foreground)] font-medium">Score</th>
+                <th className="text-left px-3 py-2.5 text-[var(--muted-foreground)] font-medium">Away</th>
+                <th className="text-center px-3 py-2.5 text-[var(--muted-foreground)] font-medium whitespace-nowrap">Shots H-A</th>
+                <th className="text-center px-3 py-2.5 text-[var(--muted-foreground)] font-medium whitespace-nowrap">On Target H-A</th>
+                <th className="text-center px-3 py-2.5 text-[var(--muted-foreground)] font-medium whitespace-nowrap">Corners H-A</th>
+                <th className="text-center px-3 py-2.5 text-[var(--muted-foreground)] font-medium whitespace-nowrap">Cards H / A</th>
               </tr>
             </thead>
             <tbody>
               {filtered.length === 0 && (
                 <tr>
-                  <td colSpan={8} className="text-center py-10 text-gray-500">No matches found</td>
+                  <td colSpan={8} className="text-center py-10 text-[var(--muted-foreground)]">No matches found</td>
                 </tr>
               )}
               {filtered.map((r, i) => {
@@ -185,31 +185,31 @@ export default function Matches() {
                     <tr
                       key={i}
                       style={rowBorderStyle(r.result)}
-                      className="border-b border-gray-800/60 hover:bg-gray-800/30 transition-colors"
+                      className="border-b border-[var(--border)] hover:bg-[var(--secondary)] transition-colors"
                     >
-                      <td className="px-3 py-2.5 text-gray-400 whitespace-nowrap tabular-nums">
+                      <td className="px-3 py-2.5 text-[var(--muted-foreground)] whitespace-nowrap tabular-nums">
                         {r.match_date ?? '—'}
                       </td>
-                      <td className="px-3 py-2.5 text-right text-white font-medium">{r.home_team}</td>
-                      <td className="px-3 py-2.5 text-center font-bold text-white tabular-nums whitespace-nowrap">
+                      <td className="px-3 py-2.5 text-right text-[var(--foreground)] font-medium">{r.home_team}</td>
+                      <td className="px-3 py-2.5 text-center font-bold text-[var(--foreground)] tabular-nums whitespace-nowrap">
                         {!isBlank(r.home_goals) && !isBlank(r.away_goals)
                           ? `${r.home_goals}-${r.away_goals}`
                           : '—'}
                       </td>
-                      <td className="px-3 py-2.5 text-left text-white font-medium">{r.away_team}</td>
+                      <td className="px-3 py-2.5 text-left text-[var(--foreground)] font-medium">{r.away_team}</td>
                       {hasStats(r) ? (
                         <>
-                          <td className="px-3 py-2.5 text-center text-gray-300 tabular-nums">{pair(r.home_shots, r.away_shots)}</td>
-                          <td className="px-3 py-2.5 text-center text-gray-300 tabular-nums">{pair(r.home_shots_target, r.away_shots_target)}</td>
-                          <td className="px-3 py-2.5 text-center text-gray-300 tabular-nums">{pair(r.home_corners, r.away_corners)}</td>
+                          <td className="px-3 py-2.5 text-center text-[var(--foreground)] tabular-nums">{pair(r.home_shots, r.away_shots)}</td>
+                          <td className="px-3 py-2.5 text-center text-[var(--foreground)] tabular-nums">{pair(r.home_shots_target, r.away_shots_target)}</td>
+                          <td className="px-3 py-2.5 text-center text-[var(--foreground)] tabular-nums">{pair(r.home_corners, r.away_corners)}</td>
                           <td className="px-3 py-2.5 text-center whitespace-nowrap">
                             <Cards yellows={r.home_yellows} reds={r.home_reds} />
-                            <span className="text-gray-600 mx-1">-</span>
+                            <span className="text-[var(--muted-foreground)]/60 mx-1">-</span>
                             <Cards yellows={r.away_yellows} reds={r.away_reds} />
                           </td>
                         </>
                       ) : (
-                        <td colSpan={4} className="px-3 py-2.5 text-center text-gray-600 text-xs">
+                        <td colSpan={4} className="px-3 py-2.5 text-center text-[var(--muted-foreground)]/60 text-xs">
                           No stats available
                         </td>
                       )}
@@ -217,8 +217,8 @@ export default function Matches() {
                   )
                 } catch {
                   return (
-                    <tr key={i} className="border-b border-gray-800/60">
-                      <td colSpan={8} className="px-3 py-2.5 text-center text-gray-600 text-xs">
+                    <tr key={i} className="border-b border-[var(--border)]">
+                      <td colSpan={8} className="px-3 py-2.5 text-center text-[var(--muted-foreground)]/60 text-xs">
                         Error rendering row
                       </td>
                     </tr>
@@ -234,7 +234,7 @@ export default function Matches() {
           <button
             onClick={() => setLimit(l => l + 50)}
             disabled={loading}
-            className="px-5 py-2 rounded-lg bg-gray-800 border border-gray-700 text-sm text-gray-300 hover:text-white hover:border-emerald-500/50 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+            className="px-5 py-2 rounded-lg bg-[var(--card)] border border-[var(--border)] text-sm text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:border-[var(--primary)]/50 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
           >
             Load 50 more
           </button>
